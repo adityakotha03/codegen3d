@@ -1,0 +1,17 @@
+{
+  "id": "0025d57953fc4c8a80a44e59294e6841",
+  "description": "a blue spherical Earth featuring polygonal continents and a diamond shape.",
+  "clip_similarity": {
+    "average_clip_score": 0.3243815104166667,
+    "max_clip_score": 0.3369140625,
+    "individual_clip_scores": {
+      "3d_bench\\0025d57953fc4c8a80a44e59294e6841\\0025d57953fc4c8a80a44e59294e6841_1.png": 0.31591796875,
+      "3d_bench\\0025d57953fc4c8a80a44e59294e6841\\0025d57953fc4c8a80a44e59294e6841_2.png": 0.326171875,
+      "3d_bench\\0025d57953fc4c8a80a44e59294e6841\\0025d57953fc4c8a80a44e59294e6841_3.png": 0.3369140625,
+      "3d_bench\\0025d57953fc4c8a80a44e59294e6841\\0025d57953fc4c8a80a44e59294e6841_4.png": 0.33056640625,
+      "3d_bench\\0025d57953fc4c8a80a44e59294e6841\\0025d57953fc4c8a80a44e59294e6841_5.png": 0.311767578125,
+      "3d_bench\\0025d57953fc4c8a80a44e59294e6841\\0025d57953fc4c8a80a44e59294e6841_6.png": 0.324951171875
+    },
+    "num_valid_images": 6
+  }
+}

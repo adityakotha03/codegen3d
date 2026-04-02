@@ -1,0 +1,17 @@
+{
+  "id": "106a7193625a4472b77beb3f3efa5bb4",
+  "description": "A wooden box with a lid, resembling a planter or chest.",
+  "clip_similarity": {
+    "average_clip_score": 0.29638671875,
+    "max_clip_score": 0.3125,
+    "individual_clip_scores": {
+      "3d_bench\\106a7193625a4472b77beb3f3efa5bb4\\106a7193625a4472b77beb3f3efa5bb4_1.png": 0.29736328125,
+      "3d_bench\\106a7193625a4472b77beb3f3efa5bb4\\106a7193625a4472b77beb3f3efa5bb4_2.png": 0.3125,
+      "3d_bench\\106a7193625a4472b77beb3f3efa5bb4\\106a7193625a4472b77beb3f3efa5bb4_3.png": 0.29931640625,
+      "3d_bench\\106a7193625a4472b77beb3f3efa5bb4\\106a7193625a4472b77beb3f3efa5bb4_4.png": 0.3115234375,
+      "3d_bench\\106a7193625a4472b77beb3f3efa5bb4\\106a7193625a4472b77beb3f3efa5bb4_5.png": 0.287353515625,
+      "3d_bench\\106a7193625a4472b77beb3f3efa5bb4\\106a7193625a4472b77beb3f3efa5bb4_6.png": 0.270263671875
+    },
+    "num_valid_images": 6
+  }
+}

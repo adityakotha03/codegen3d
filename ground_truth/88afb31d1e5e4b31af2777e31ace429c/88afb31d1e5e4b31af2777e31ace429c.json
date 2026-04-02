@@ -1,0 +1,17 @@
+{
+  "id": "88afb31d1e5e4b31af2777e31ace429c",
+  "description": "a strawberry",
+  "clip_similarity": {
+    "average_clip_score": 0.2989501953125,
+    "max_clip_score": 0.330322265625,
+    "individual_clip_scores": {
+      "3d_bench\\88afb31d1e5e4b31af2777e31ace429c\\88afb31d1e5e4b31af2777e31ace429c_1.png": 0.302001953125,
+      "3d_bench\\88afb31d1e5e4b31af2777e31ace429c\\88afb31d1e5e4b31af2777e31ace429c_2.png": 0.3212890625,
+      "3d_bench\\88afb31d1e5e4b31af2777e31ace429c\\88afb31d1e5e4b31af2777e31ace429c_3.png": 0.329345703125,
+      "3d_bench\\88afb31d1e5e4b31af2777e31ace429c\\88afb31d1e5e4b31af2777e31ace429c_4.png": 0.330322265625,
+      "3d_bench\\88afb31d1e5e4b31af2777e31ace429c\\88afb31d1e5e4b31af2777e31ace429c_5.png": 0.242431640625,
+      "3d_bench\\88afb31d1e5e4b31af2777e31ace429c\\88afb31d1e5e4b31af2777e31ace429c_6.png": 0.268310546875
+    },
+    "num_valid_images": 6
+  }
+}

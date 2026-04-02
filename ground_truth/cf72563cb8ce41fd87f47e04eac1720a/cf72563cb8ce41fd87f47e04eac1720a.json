@@ -1,0 +1,17 @@
+{
+  "id": "cf72563cb8ce41fd87f47e04eac1720a",
+  "description": "a pink and yellow ping pong ball with a wooden stick.",
+  "clip_similarity": {
+    "average_clip_score": 0.30810546875,
+    "max_clip_score": 0.33447265625,
+    "individual_clip_scores": {
+      "3d_bench\\cf72563cb8ce41fd87f47e04eac1720a\\cf72563cb8ce41fd87f47e04eac1720a_1.png": 0.274658203125,
+      "3d_bench\\cf72563cb8ce41fd87f47e04eac1720a\\cf72563cb8ce41fd87f47e04eac1720a_2.png": 0.32373046875,
+      "3d_bench\\cf72563cb8ce41fd87f47e04eac1720a\\cf72563cb8ce41fd87f47e04eac1720a_3.png": 0.263916015625,
+      "3d_bench\\cf72563cb8ce41fd87f47e04eac1720a\\cf72563cb8ce41fd87f47e04eac1720a_4.png": 0.321533203125,
+      "3d_bench\\cf72563cb8ce41fd87f47e04eac1720a\\cf72563cb8ce41fd87f47e04eac1720a_5.png": 0.33447265625,
+      "3d_bench\\cf72563cb8ce41fd87f47e04eac1720a\\cf72563cb8ce41fd87f47e04eac1720a_6.png": 0.330322265625
+    },
+    "num_valid_images": 6
+  }
+}

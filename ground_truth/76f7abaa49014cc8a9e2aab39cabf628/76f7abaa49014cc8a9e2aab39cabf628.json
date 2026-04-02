@@ -1,0 +1,17 @@
+{
+  "id": "76f7abaa49014cc8a9e2aab39cabf628",
+  "description": "a computer desk featuring a monitor, keyboard, and mouse.",
+  "clip_similarity": {
+    "average_clip_score": 0.2510172526041667,
+    "max_clip_score": 0.319091796875,
+    "individual_clip_scores": {
+      "3d_bench\\76f7abaa49014cc8a9e2aab39cabf628\\76f7abaa49014cc8a9e2aab39cabf628_1.png": 0.319091796875,
+      "3d_bench\\76f7abaa49014cc8a9e2aab39cabf628\\76f7abaa49014cc8a9e2aab39cabf628_2.png": 0.282470703125,
+      "3d_bench\\76f7abaa49014cc8a9e2aab39cabf628\\76f7abaa49014cc8a9e2aab39cabf628_3.png": 0.307373046875,
+      "3d_bench\\76f7abaa49014cc8a9e2aab39cabf628\\76f7abaa49014cc8a9e2aab39cabf628_4.png": 0.23046875,
+      "3d_bench\\76f7abaa49014cc8a9e2aab39cabf628\\76f7abaa49014cc8a9e2aab39cabf628_5.png": 0.1937255859375,
+      "3d_bench\\76f7abaa49014cc8a9e2aab39cabf628\\76f7abaa49014cc8a9e2aab39cabf628_6.png": 0.1729736328125
+    },
+    "num_valid_images": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "397ad6222cf64bf3b6ff5eee4a1f002c",
+  "description": "a white table and chair.",
+  "clip_similarity": {
+    "average_clip_score": 0.288818359375,
+    "max_clip_score": 0.3203125,
+    "individual_clip_scores": {
+      "3d_bench\\397ad6222cf64bf3b6ff5eee4a1f002c\\397ad6222cf64bf3b6ff5eee4a1f002c_1.png": 0.3203125,
+      "3d_bench\\397ad6222cf64bf3b6ff5eee4a1f002c\\397ad6222cf64bf3b6ff5eee4a1f002c_2.png": 0.310546875,
+      "3d_bench\\397ad6222cf64bf3b6ff5eee4a1f002c\\397ad6222cf64bf3b6ff5eee4a1f002c_3.png": 0.311279296875,
+      "3d_bench\\397ad6222cf64bf3b6ff5eee4a1f002c\\397ad6222cf64bf3b6ff5eee4a1f002c_4.png": 0.309326171875,
+      "3d_bench\\397ad6222cf64bf3b6ff5eee4a1f002c\\397ad6222cf64bf3b6ff5eee4a1f002c_5.png": 0.2470703125,
+      "3d_bench\\397ad6222cf64bf3b6ff5eee4a1f002c\\397ad6222cf64bf3b6ff5eee4a1f002c_6.png": 0.234375
+    },
+    "num_valid_images": 6
+  }
+}

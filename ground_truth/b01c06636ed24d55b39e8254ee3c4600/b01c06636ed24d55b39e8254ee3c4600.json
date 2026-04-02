@@ -1,0 +1,17 @@
+{
+  "id": "b01c06636ed24d55b39e8254ee3c4600",
+  "description": "Round wall clock with a minimalistic design, featuring a tan, matte bezel, a white dial, black numerals in a unique font, and a black hour hand with a red minute hand.",
+  "clip_similarity": {
+    "average_clip_score": 0.30108642578125,
+    "max_clip_score": 0.3193359375,
+    "individual_clip_scores": {
+      "3d_bench\\b01c06636ed24d55b39e8254ee3c4600\\b01c06636ed24d55b39e8254ee3c4600_1.png": 0.308837890625,
+      "3d_bench\\b01c06636ed24d55b39e8254ee3c4600\\b01c06636ed24d55b39e8254ee3c4600_2.png": 0.311767578125,
+      "3d_bench\\b01c06636ed24d55b39e8254ee3c4600\\b01c06636ed24d55b39e8254ee3c4600_3.png": 0.310302734375,
+      "3d_bench\\b01c06636ed24d55b39e8254ee3c4600\\b01c06636ed24d55b39e8254ee3c4600_4.png": 0.3193359375,
+      "3d_bench\\b01c06636ed24d55b39e8254ee3c4600\\b01c06636ed24d55b39e8254ee3c4600_5.png": 0.311767578125,
+      "3d_bench\\b01c06636ed24d55b39e8254ee3c4600\\b01c06636ed24d55b39e8254ee3c4600_6.png": 0.2445068359375
+    },
+    "num_valid_images": 6
+  }
+}

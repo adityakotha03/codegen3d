@@ -1,0 +1,17 @@
+{
+  "id": "0eb15bd286764e008d812aee1e246b26",
+  "description": "A wooden stick with a blue diamond on it.",
+  "clip_similarity": {
+    "average_clip_score": 0.286376953125,
+    "max_clip_score": 0.338134765625,
+    "individual_clip_scores": {
+      "3d_bench\\0eb15bd286764e008d812aee1e246b26\\0eb15bd286764e008d812aee1e246b26_1.png": 0.305908203125,
+      "3d_bench\\0eb15bd286764e008d812aee1e246b26\\0eb15bd286764e008d812aee1e246b26_2.png": 0.329345703125,
+      "3d_bench\\0eb15bd286764e008d812aee1e246b26\\0eb15bd286764e008d812aee1e246b26_3.png": 0.288330078125,
+      "3d_bench\\0eb15bd286764e008d812aee1e246b26\\0eb15bd286764e008d812aee1e246b26_4.png": 0.338134765625,
+      "3d_bench\\0eb15bd286764e008d812aee1e246b26\\0eb15bd286764e008d812aee1e246b26_5.png": 0.231201171875,
+      "3d_bench\\0eb15bd286764e008d812aee1e246b26\\0eb15bd286764e008d812aee1e246b26_6.png": 0.225341796875
+    },
+    "num_valid_images": 6
+  }
+}

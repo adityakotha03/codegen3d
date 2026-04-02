@@ -1,0 +1,17 @@
+{
+  "id": "57dcf50fd0464b31bf1fccaf08690460",
+  "description": "a girl in a colorful costume with a fox tail and bunny ears.",
+  "clip_similarity": {
+    "average_clip_score": 0.24560546875,
+    "max_clip_score": 0.283935546875,
+    "individual_clip_scores": {
+      "3d_bench\\57dcf50fd0464b31bf1fccaf08690460\\57dcf50fd0464b31bf1fccaf08690460_1.png": 0.279052734375,
+      "3d_bench\\57dcf50fd0464b31bf1fccaf08690460\\57dcf50fd0464b31bf1fccaf08690460_2.png": 0.2359619140625,
+      "3d_bench\\57dcf50fd0464b31bf1fccaf08690460\\57dcf50fd0464b31bf1fccaf08690460_3.png": 0.273681640625,
+      "3d_bench\\57dcf50fd0464b31bf1fccaf08690460\\57dcf50fd0464b31bf1fccaf08690460_4.png": 0.283935546875,
+      "3d_bench\\57dcf50fd0464b31bf1fccaf08690460\\57dcf50fd0464b31bf1fccaf08690460_5.png": 0.2080078125,
+      "3d_bench\\57dcf50fd0464b31bf1fccaf08690460\\57dcf50fd0464b31bf1fccaf08690460_6.png": 0.1929931640625
+    },
+    "num_valid_images": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "95f3d6b37a16463e9d47d20f064af3fa",
+  "description": "a brown leather book with an open cover.",
+  "clip_similarity": {
+    "average_clip_score": 0.25811767578125,
+    "max_clip_score": 0.271484375,
+    "individual_clip_scores": {
+      "3d_bench\\95f3d6b37a16463e9d47d20f064af3fa\\95f3d6b37a16463e9d47d20f064af3fa_1.png": 0.271484375,
+      "3d_bench\\95f3d6b37a16463e9d47d20f064af3fa\\95f3d6b37a16463e9d47d20f064af3fa_2.png": 0.27001953125,
+      "3d_bench\\95f3d6b37a16463e9d47d20f064af3fa\\95f3d6b37a16463e9d47d20f064af3fa_3.png": 0.2626953125,
+      "3d_bench\\95f3d6b37a16463e9d47d20f064af3fa\\95f3d6b37a16463e9d47d20f064af3fa_4.png": 0.2271728515625,
+      "3d_bench\\95f3d6b37a16463e9d47d20f064af3fa\\95f3d6b37a16463e9d47d20f064af3fa_5.png": 0.262451171875,
+      "3d_bench\\95f3d6b37a16463e9d47d20f064af3fa\\95f3d6b37a16463e9d47d20f064af3fa_6.png": 0.2548828125
+    },
+    "num_valid_images": 6
+  }
+}

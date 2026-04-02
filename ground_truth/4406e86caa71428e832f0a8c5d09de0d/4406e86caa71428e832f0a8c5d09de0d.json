@@ -1,0 +1,17 @@
+{
+  "id": "4406e86caa71428e832f0a8c5d09de0d",
+  "description": "various food items, including a slushie, ice cream cones, a sandwich, and a hot dog, hanging from strings.",
+  "clip_similarity": {
+    "average_clip_score": 0.2546793619791667,
+    "max_clip_score": 0.275634765625,
+    "individual_clip_scores": {
+      "3d_bench\\4406e86caa71428e832f0a8c5d09de0d\\4406e86caa71428e832f0a8c5d09de0d_1.png": 0.265380859375,
+      "3d_bench\\4406e86caa71428e832f0a8c5d09de0d\\4406e86caa71428e832f0a8c5d09de0d_2.png": 0.275634765625,
+      "3d_bench\\4406e86caa71428e832f0a8c5d09de0d\\4406e86caa71428e832f0a8c5d09de0d_3.png": 0.27001953125,
+      "3d_bench\\4406e86caa71428e832f0a8c5d09de0d\\4406e86caa71428e832f0a8c5d09de0d_4.png": 0.265869140625,
+      "3d_bench\\4406e86caa71428e832f0a8c5d09de0d\\4406e86caa71428e832f0a8c5d09de0d_5.png": 0.2164306640625,
+      "3d_bench\\4406e86caa71428e832f0a8c5d09de0d\\4406e86caa71428e832f0a8c5d09de0d_6.png": 0.2347412109375
+    },
+    "num_valid_images": 6
+  }
+}

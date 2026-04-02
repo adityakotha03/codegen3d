@@ -1,0 +1,17 @@
+{
+  "id": "c2ee2dfed3ad4a34bd535de881badecf",
+  "description": "A yellow packaging box of chocolate bars with a label.",
+  "clip_similarity": {
+    "average_clip_score": 0.22792561848958334,
+    "max_clip_score": 0.2496337890625,
+    "individual_clip_scores": {
+      "3d_bench\\c2ee2dfed3ad4a34bd535de881badecf\\c2ee2dfed3ad4a34bd535de881badecf_1.png": 0.218017578125,
+      "3d_bench\\c2ee2dfed3ad4a34bd535de881badecf\\c2ee2dfed3ad4a34bd535de881badecf_2.png": 0.203369140625,
+      "3d_bench\\c2ee2dfed3ad4a34bd535de881badecf\\c2ee2dfed3ad4a34bd535de881badecf_3.png": 0.2332763671875,
+      "3d_bench\\c2ee2dfed3ad4a34bd535de881badecf\\c2ee2dfed3ad4a34bd535de881badecf_4.png": 0.239013671875,
+      "3d_bench\\c2ee2dfed3ad4a34bd535de881badecf\\c2ee2dfed3ad4a34bd535de881badecf_5.png": 0.2242431640625,
+      "3d_bench\\c2ee2dfed3ad4a34bd535de881badecf\\c2ee2dfed3ad4a34bd535de881badecf_6.png": 0.2496337890625
+    },
+    "num_valid_images": 6
+  }
+}

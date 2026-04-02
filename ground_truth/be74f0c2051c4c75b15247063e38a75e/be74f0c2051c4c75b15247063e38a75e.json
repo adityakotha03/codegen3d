@@ -1,0 +1,17 @@
+{
+  "id": "be74f0c2051c4c75b15247063e38a75e",
+  "description": "low-poly model of a red bottle.",
+  "clip_similarity": {
+    "average_clip_score": 0.3249104817708333,
+    "max_clip_score": 0.3603515625,
+    "individual_clip_scores": {
+      "3d_bench\\be74f0c2051c4c75b15247063e38a75e\\be74f0c2051c4c75b15247063e38a75e_1.png": 0.3447265625,
+      "3d_bench\\be74f0c2051c4c75b15247063e38a75e\\be74f0c2051c4c75b15247063e38a75e_2.png": 0.358642578125,
+      "3d_bench\\be74f0c2051c4c75b15247063e38a75e\\be74f0c2051c4c75b15247063e38a75e_3.png": 0.343994140625,
+      "3d_bench\\be74f0c2051c4c75b15247063e38a75e\\be74f0c2051c4c75b15247063e38a75e_4.png": 0.3603515625,
+      "3d_bench\\be74f0c2051c4c75b15247063e38a75e\\be74f0c2051c4c75b15247063e38a75e_5.png": 0.270263671875,
+      "3d_bench\\be74f0c2051c4c75b15247063e38a75e\\be74f0c2051c4c75b15247063e38a75e_6.png": 0.271484375
+    },
+    "num_valid_images": 6
+  }
+}

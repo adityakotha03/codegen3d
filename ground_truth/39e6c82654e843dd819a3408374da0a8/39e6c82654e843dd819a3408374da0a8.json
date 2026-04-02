@@ -1,0 +1,17 @@
+{
+  "id": "39e6c82654e843dd819a3408374da0a8",
+  "description": "a cake with pink and white frosting and the number 4 on it.",
+  "clip_similarity": {
+    "average_clip_score": 0.2663981119791667,
+    "max_clip_score": 0.31494140625,
+    "individual_clip_scores": {
+      "3d_bench\\39e6c82654e843dd819a3408374da0a8\\39e6c82654e843dd819a3408374da0a8_1.png": 0.31494140625,
+      "3d_bench\\39e6c82654e843dd819a3408374da0a8\\39e6c82654e843dd819a3408374da0a8_2.png": 0.29248046875,
+      "3d_bench\\39e6c82654e843dd819a3408374da0a8\\39e6c82654e843dd819a3408374da0a8_3.png": 0.291748046875,
+      "3d_bench\\39e6c82654e843dd819a3408374da0a8\\39e6c82654e843dd819a3408374da0a8_4.png": 0.293212890625,
+      "3d_bench\\39e6c82654e843dd819a3408374da0a8\\39e6c82654e843dd819a3408374da0a8_5.png": 0.2481689453125,
+      "3d_bench\\39e6c82654e843dd819a3408374da0a8\\39e6c82654e843dd819a3408374da0a8_6.png": 0.1578369140625
+    },
+    "num_valid_images": 6
+  }
+}

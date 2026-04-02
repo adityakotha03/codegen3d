@@ -1,0 +1,17 @@
+{
+  "id": "3dc3bdbea2724a48ad2c843c8a34bb00",
+  "description": "a white metal door with a black handle, metal frame, and railing.",
+  "clip_similarity": {
+    "average_clip_score": 0.2437744140625,
+    "max_clip_score": 0.2861328125,
+    "individual_clip_scores": {
+      "3d_bench\\3dc3bdbea2724a48ad2c843c8a34bb00\\3dc3bdbea2724a48ad2c843c8a34bb00_1.png": 0.259033203125,
+      "3d_bench\\3dc3bdbea2724a48ad2c843c8a34bb00\\3dc3bdbea2724a48ad2c843c8a34bb00_2.png": 0.2861328125,
+      "3d_bench\\3dc3bdbea2724a48ad2c843c8a34bb00\\3dc3bdbea2724a48ad2c843c8a34bb00_3.png": 0.23779296875,
+      "3d_bench\\3dc3bdbea2724a48ad2c843c8a34bb00\\3dc3bdbea2724a48ad2c843c8a34bb00_4.png": 0.2288818359375,
+      "3d_bench\\3dc3bdbea2724a48ad2c843c8a34bb00\\3dc3bdbea2724a48ad2c843c8a34bb00_5.png": 0.231201171875,
+      "3d_bench\\3dc3bdbea2724a48ad2c843c8a34bb00\\3dc3bdbea2724a48ad2c843c8a34bb00_6.png": 0.2196044921875
+    },
+    "num_valid_images": 6
+  }
+}

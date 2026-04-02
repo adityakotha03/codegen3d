@@ -1,0 +1,17 @@
+{
+  "id": "93f48ed116e44dc8b1dc4801bbd3a3eb",
+  "description": "a white and blue jet ski.",
+  "clip_similarity": {
+    "average_clip_score": 0.25079345703125,
+    "max_clip_score": 0.293212890625,
+    "individual_clip_scores": {
+      "3d_bench\\93f48ed116e44dc8b1dc4801bbd3a3eb\\93f48ed116e44dc8b1dc4801bbd3a3eb_1.png": 0.2193603515625,
+      "3d_bench\\93f48ed116e44dc8b1dc4801bbd3a3eb\\93f48ed116e44dc8b1dc4801bbd3a3eb_2.png": 0.293212890625,
+      "3d_bench\\93f48ed116e44dc8b1dc4801bbd3a3eb\\93f48ed116e44dc8b1dc4801bbd3a3eb_3.png": 0.2220458984375,
+      "3d_bench\\93f48ed116e44dc8b1dc4801bbd3a3eb\\93f48ed116e44dc8b1dc4801bbd3a3eb_4.png": 0.26904296875,
+      "3d_bench\\93f48ed116e44dc8b1dc4801bbd3a3eb\\93f48ed116e44dc8b1dc4801bbd3a3eb_5.png": 0.289306640625,
+      "3d_bench\\93f48ed116e44dc8b1dc4801bbd3a3eb\\93f48ed116e44dc8b1dc4801bbd3a3eb_6.png": 0.2117919921875
+    },
+    "num_valid_images": 6
+  }
+}

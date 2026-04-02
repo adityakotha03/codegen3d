@@ -1,0 +1,17 @@
+{
+  "id": "be9f207835dd4e389905af2527b4a5f9",
+  "description": "High-top sneaker with denim texture, white rubber sole, gray laces, and anime-themed patches.",
+  "clip_similarity": {
+    "average_clip_score": 0.2796427408854167,
+    "max_clip_score": 0.322998046875,
+    "individual_clip_scores": {
+      "3d_bench\\be9f207835dd4e389905af2527b4a5f9\\be9f207835dd4e389905af2527b4a5f9_1.png": 0.320556640625,
+      "3d_bench\\be9f207835dd4e389905af2527b4a5f9\\be9f207835dd4e389905af2527b4a5f9_2.png": 0.267578125,
+      "3d_bench\\be9f207835dd4e389905af2527b4a5f9\\be9f207835dd4e389905af2527b4a5f9_3.png": 0.322998046875,
+      "3d_bench\\be9f207835dd4e389905af2527b4a5f9\\be9f207835dd4e389905af2527b4a5f9_4.png": 0.2392578125,
+      "3d_bench\\be9f207835dd4e389905af2527b4a5f9\\be9f207835dd4e389905af2527b4a5f9_5.png": 0.290771484375,
+      "3d_bench\\be9f207835dd4e389905af2527b4a5f9\\be9f207835dd4e389905af2527b4a5f9_6.png": 0.2366943359375
+    },
+    "num_valid_images": 6
+  }
+}

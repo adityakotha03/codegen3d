@@ -1,0 +1,17 @@
+{
+  "id": "2c7907fd84794049824c235c7fc9e513",
+  "description": "a wooden boat with a paddle and various accessories.",
+  "clip_similarity": {
+    "average_clip_score": 0.2713419596354167,
+    "max_clip_score": 0.325439453125,
+    "individual_clip_scores": {
+      "3d_bench\\2c7907fd84794049824c235c7fc9e513\\2c7907fd84794049824c235c7fc9e513_1.png": 0.26025390625,
+      "3d_bench\\2c7907fd84794049824c235c7fc9e513\\2c7907fd84794049824c235c7fc9e513_2.png": 0.325439453125,
+      "3d_bench\\2c7907fd84794049824c235c7fc9e513\\2c7907fd84794049824c235c7fc9e513_3.png": 0.246826171875,
+      "3d_bench\\2c7907fd84794049824c235c7fc9e513\\2c7907fd84794049824c235c7fc9e513_4.png": 0.317138671875,
+      "3d_bench\\2c7907fd84794049824c235c7fc9e513\\2c7907fd84794049824c235c7fc9e513_5.png": 0.25537109375,
+      "3d_bench\\2c7907fd84794049824c235c7fc9e513\\2c7907fd84794049824c235c7fc9e513_6.png": 0.2230224609375
+    },
+    "num_valid_images": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "06012dd795fc4511b33aa9317aa7793e",
+  "description": "a movie camera on a tripod.",
+  "clip_similarity": {
+    "average_clip_score": 0.2674763997395833,
+    "max_clip_score": 0.306640625,
+    "individual_clip_scores": {
+      "3d_bench\\06012dd795fc4511b33aa9317aa7793e\\06012dd795fc4511b33aa9317aa7793e_1.png": 0.29638671875,
+      "3d_bench\\06012dd795fc4511b33aa9317aa7793e\\06012dd795fc4511b33aa9317aa7793e_2.png": 0.306640625,
+      "3d_bench\\06012dd795fc4511b33aa9317aa7793e\\06012dd795fc4511b33aa9317aa7793e_3.png": 0.300537109375,
+      "3d_bench\\06012dd795fc4511b33aa9317aa7793e\\06012dd795fc4511b33aa9317aa7793e_4.png": 0.29736328125,
+      "3d_bench\\06012dd795fc4511b33aa9317aa7793e\\06012dd795fc4511b33aa9317aa7793e_5.png": 0.207275390625,
+      "3d_bench\\06012dd795fc4511b33aa9317aa7793e\\06012dd795fc4511b33aa9317aa7793e_6.png": 0.1966552734375
+    },
+    "num_valid_images": 6
+  }
+}

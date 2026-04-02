@@ -1,0 +1,17 @@
+{
+  "id": "822dbdc96f384517bf04c680ff77dd29",
+  "description": "A stylized a green broom with a dark handle, featuring decorative purple and white patterns on the broom head.",
+  "clip_similarity": {
+    "average_clip_score": 0.2572835286458333,
+    "max_clip_score": 0.27978515625,
+    "individual_clip_scores": {
+      "3d_bench\\822dbdc96f384517bf04c680ff77dd29\\822dbdc96f384517bf04c680ff77dd29_1.png": 0.2281494140625,
+      "3d_bench\\822dbdc96f384517bf04c680ff77dd29\\822dbdc96f384517bf04c680ff77dd29_2.png": 0.26953125,
+      "3d_bench\\822dbdc96f384517bf04c680ff77dd29\\822dbdc96f384517bf04c680ff77dd29_3.png": 0.2325439453125,
+      "3d_bench\\822dbdc96f384517bf04c680ff77dd29\\822dbdc96f384517bf04c680ff77dd29_4.png": 0.27978515625,
+      "3d_bench\\822dbdc96f384517bf04c680ff77dd29\\822dbdc96f384517bf04c680ff77dd29_5.png": 0.2705078125,
+      "3d_bench\\822dbdc96f384517bf04c680ff77dd29\\822dbdc96f384517bf04c680ff77dd29_6.png": 0.26318359375
+    },
+    "num_valid_images": 6
+  }
+}

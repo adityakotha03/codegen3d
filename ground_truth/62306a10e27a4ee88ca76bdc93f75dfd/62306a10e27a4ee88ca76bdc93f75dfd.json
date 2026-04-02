@@ -1,0 +1,17 @@
+{
+  "id": "62306a10e27a4ee88ca76bdc93f75dfd",
+  "description": "a carp fish.",
+  "clip_similarity": {
+    "average_clip_score": 0.27978515625,
+    "max_clip_score": 0.328857421875,
+    "individual_clip_scores": {
+      "3d_bench\\62306a10e27a4ee88ca76bdc93f75dfd\\62306a10e27a4ee88ca76bdc93f75dfd_1.png": 0.326904296875,
+      "3d_bench\\62306a10e27a4ee88ca76bdc93f75dfd\\62306a10e27a4ee88ca76bdc93f75dfd_2.png": 0.2391357421875,
+      "3d_bench\\62306a10e27a4ee88ca76bdc93f75dfd\\62306a10e27a4ee88ca76bdc93f75dfd_3.png": 0.328857421875,
+      "3d_bench\\62306a10e27a4ee88ca76bdc93f75dfd\\62306a10e27a4ee88ca76bdc93f75dfd_4.png": 0.263427734375,
+      "3d_bench\\62306a10e27a4ee88ca76bdc93f75dfd\\62306a10e27a4ee88ca76bdc93f75dfd_5.png": 0.2476806640625,
+      "3d_bench\\62306a10e27a4ee88ca76bdc93f75dfd\\62306a10e27a4ee88ca76bdc93f75dfd_6.png": 0.272705078125
+    },
+    "num_valid_images": 6
+  }
+}

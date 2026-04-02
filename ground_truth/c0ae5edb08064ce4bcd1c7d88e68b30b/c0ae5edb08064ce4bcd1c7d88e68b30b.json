@@ -1,0 +1,17 @@
+{
+  "id": "c0ae5edb08064ce4bcd1c7d88e68b30b",
+  "description": "a green telephone.",
+  "clip_similarity": {
+    "average_clip_score": 0.2749837239583333,
+    "max_clip_score": 0.308349609375,
+    "individual_clip_scores": {
+      "3d_bench\\c0ae5edb08064ce4bcd1c7d88e68b30b\\c0ae5edb08064ce4bcd1c7d88e68b30b_1.png": 0.2529296875,
+      "3d_bench\\c0ae5edb08064ce4bcd1c7d88e68b30b\\c0ae5edb08064ce4bcd1c7d88e68b30b_2.png": 0.308349609375,
+      "3d_bench\\c0ae5edb08064ce4bcd1c7d88e68b30b\\c0ae5edb08064ce4bcd1c7d88e68b30b_3.png": 0.2413330078125,
+      "3d_bench\\c0ae5edb08064ce4bcd1c7d88e68b30b\\c0ae5edb08064ce4bcd1c7d88e68b30b_4.png": 0.30615234375,
+      "3d_bench\\c0ae5edb08064ce4bcd1c7d88e68b30b\\c0ae5edb08064ce4bcd1c7d88e68b30b_5.png": 0.2479248046875,
+      "3d_bench\\c0ae5edb08064ce4bcd1c7d88e68b30b\\c0ae5edb08064ce4bcd1c7d88e68b30b_6.png": 0.293212890625
+    },
+    "num_valid_images": 6
+  }
+}

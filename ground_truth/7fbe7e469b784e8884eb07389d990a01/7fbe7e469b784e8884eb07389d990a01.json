@@ -1,0 +1,17 @@
+{
+  "id": "7fbe7e469b784e8884eb07389d990a01",
+  "description": "a gray Dodge Grand Caravan van.",
+  "clip_similarity": {
+    "average_clip_score": 0.24542236328125,
+    "max_clip_score": 0.290771484375,
+    "individual_clip_scores": {
+      "3d_bench\\7fbe7e469b784e8884eb07389d990a01\\7fbe7e469b784e8884eb07389d990a01_1.png": 0.286376953125,
+      "3d_bench\\7fbe7e469b784e8884eb07389d990a01\\7fbe7e469b784e8884eb07389d990a01_2.png": 0.255126953125,
+      "3d_bench\\7fbe7e469b784e8884eb07389d990a01\\7fbe7e469b784e8884eb07389d990a01_3.png": 0.290771484375,
+      "3d_bench\\7fbe7e469b784e8884eb07389d990a01\\7fbe7e469b784e8884eb07389d990a01_4.png": 0.2242431640625,
+      "3d_bench\\7fbe7e469b784e8884eb07389d990a01\\7fbe7e469b784e8884eb07389d990a01_5.png": 0.2091064453125,
+      "3d_bench\\7fbe7e469b784e8884eb07389d990a01\\7fbe7e469b784e8884eb07389d990a01_6.png": 0.2069091796875
+    },
+    "num_valid_images": 6
+  }
+}

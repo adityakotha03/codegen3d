@@ -1,0 +1,17 @@
+{
+  "id": "5369d70668b441eda59a5e1dba46ef1c",
+  "description": "White plastic bottle model",
+  "clip_similarity": {
+    "average_clip_score": 0.2830403645833333,
+    "max_clip_score": 0.31689453125,
+    "individual_clip_scores": {
+      "3d_bench\\5369d70668b441eda59a5e1dba46ef1c\\5369d70668b441eda59a5e1dba46ef1c_1.png": 0.31689453125,
+      "3d_bench\\5369d70668b441eda59a5e1dba46ef1c\\5369d70668b441eda59a5e1dba46ef1c_2.png": 0.31689453125,
+      "3d_bench\\5369d70668b441eda59a5e1dba46ef1c\\5369d70668b441eda59a5e1dba46ef1c_3.png": 0.31689453125,
+      "3d_bench\\5369d70668b441eda59a5e1dba46ef1c\\5369d70668b441eda59a5e1dba46ef1c_4.png": 0.315673828125,
+      "3d_bench\\5369d70668b441eda59a5e1dba46ef1c\\5369d70668b441eda59a5e1dba46ef1c_5.png": 0.210205078125,
+      "3d_bench\\5369d70668b441eda59a5e1dba46ef1c\\5369d70668b441eda59a5e1dba46ef1c_6.png": 0.2216796875
+    },
+    "num_valid_images": 6
+  }
+}

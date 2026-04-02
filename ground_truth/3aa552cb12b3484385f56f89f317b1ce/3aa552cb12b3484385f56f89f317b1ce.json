@@ -1,0 +1,17 @@
+{
+  "id": "3aa552cb12b3484385f56f89f317b1ce",
+  "description": "a small goldfish.",
+  "clip_similarity": {
+    "average_clip_score": 0.2752685546875,
+    "max_clip_score": 0.326171875,
+    "individual_clip_scores": {
+      "3d_bench\\3aa552cb12b3484385f56f89f317b1ce\\3aa552cb12b3484385f56f89f317b1ce_1.png": 0.326171875,
+      "3d_bench\\3aa552cb12b3484385f56f89f317b1ce\\3aa552cb12b3484385f56f89f317b1ce_2.png": 0.28173828125,
+      "3d_bench\\3aa552cb12b3484385f56f89f317b1ce\\3aa552cb12b3484385f56f89f317b1ce_3.png": 0.325439453125,
+      "3d_bench\\3aa552cb12b3484385f56f89f317b1ce\\3aa552cb12b3484385f56f89f317b1ce_4.png": 0.23974609375,
+      "3d_bench\\3aa552cb12b3484385f56f89f317b1ce\\3aa552cb12b3484385f56f89f317b1ce_5.png": 0.250244140625,
+      "3d_bench\\3aa552cb12b3484385f56f89f317b1ce\\3aa552cb12b3484385f56f89f317b1ce_6.png": 0.228271484375
+    },
+    "num_valid_images": 6
+  }
+}

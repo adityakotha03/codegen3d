@@ -1,0 +1,17 @@
+{
+  "id": "a4884ea277164aaca6f98a9e8e6708a0",
+  "description": "collection featuring a pizza, a spotted bowl, a pie on a plate, a cookie, and a large brown object.",
+  "clip_similarity": {
+    "average_clip_score": 0.274169921875,
+    "max_clip_score": 0.298583984375,
+    "individual_clip_scores": {
+      "3d_bench\\a4884ea277164aaca6f98a9e8e6708a0\\a4884ea277164aaca6f98a9e8e6708a0_1.png": 0.28271484375,
+      "3d_bench\\a4884ea277164aaca6f98a9e8e6708a0\\a4884ea277164aaca6f98a9e8e6708a0_2.png": 0.2763671875,
+      "3d_bench\\a4884ea277164aaca6f98a9e8e6708a0\\a4884ea277164aaca6f98a9e8e6708a0_3.png": 0.278076171875,
+      "3d_bench\\a4884ea277164aaca6f98a9e8e6708a0\\a4884ea277164aaca6f98a9e8e6708a0_4.png": 0.298583984375,
+      "3d_bench\\a4884ea277164aaca6f98a9e8e6708a0\\a4884ea277164aaca6f98a9e8e6708a0_5.png": 0.297607421875,
+      "3d_bench\\a4884ea277164aaca6f98a9e8e6708a0\\a4884ea277164aaca6f98a9e8e6708a0_6.png": 0.211669921875
+    },
+    "num_valid_images": 6
+  }
+}

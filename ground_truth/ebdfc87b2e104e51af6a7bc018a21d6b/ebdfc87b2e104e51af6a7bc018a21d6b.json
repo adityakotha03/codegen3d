@@ -1,0 +1,17 @@
+{
+  "id": "ebdfc87b2e104e51af6a7bc018a21d6b",
+  "description": "a table lamp with a square base and a white shade.",
+  "clip_similarity": {
+    "average_clip_score": 0.2910970052083333,
+    "max_clip_score": 0.316162109375,
+    "individual_clip_scores": {
+      "3d_bench\\ebdfc87b2e104e51af6a7bc018a21d6b\\ebdfc87b2e104e51af6a7bc018a21d6b_1.png": 0.304443359375,
+      "3d_bench\\ebdfc87b2e104e51af6a7bc018a21d6b\\ebdfc87b2e104e51af6a7bc018a21d6b_2.png": 0.315673828125,
+      "3d_bench\\ebdfc87b2e104e51af6a7bc018a21d6b\\ebdfc87b2e104e51af6a7bc018a21d6b_3.png": 0.3046875,
+      "3d_bench\\ebdfc87b2e104e51af6a7bc018a21d6b\\ebdfc87b2e104e51af6a7bc018a21d6b_4.png": 0.316162109375,
+      "3d_bench\\ebdfc87b2e104e51af6a7bc018a21d6b\\ebdfc87b2e104e51af6a7bc018a21d6b_5.png": 0.251953125,
+      "3d_bench\\ebdfc87b2e104e51af6a7bc018a21d6b\\ebdfc87b2e104e51af6a7bc018a21d6b_6.png": 0.253662109375
+    },
+    "num_valid_images": 6
+  }
+}

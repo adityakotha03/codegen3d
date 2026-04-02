@@ -1,0 +1,17 @@
+{
+  "id": "3a00f75b74ed4202b2b1551add2aa620",
+  "description": "a rainbow-colored circular object resembling a color wheel, table, and light fixture.",
+  "clip_similarity": {
+    "average_clip_score": 0.3199462890625,
+    "max_clip_score": 0.32861328125,
+    "individual_clip_scores": {
+      "3d_bench\\3a00f75b74ed4202b2b1551add2aa620\\3a00f75b74ed4202b2b1551add2aa620_1.png": 0.323974609375,
+      "3d_bench\\3a00f75b74ed4202b2b1551add2aa620\\3a00f75b74ed4202b2b1551add2aa620_2.png": 0.326904296875,
+      "3d_bench\\3a00f75b74ed4202b2b1551add2aa620\\3a00f75b74ed4202b2b1551add2aa620_3.png": 0.32861328125,
+      "3d_bench\\3a00f75b74ed4202b2b1551add2aa620\\3a00f75b74ed4202b2b1551add2aa620_4.png": 0.32373046875,
+      "3d_bench\\3a00f75b74ed4202b2b1551add2aa620\\3a00f75b74ed4202b2b1551add2aa620_5.png": 0.314453125,
+      "3d_bench\\3a00f75b74ed4202b2b1551add2aa620\\3a00f75b74ed4202b2b1551add2aa620_6.png": 0.302001953125
+    },
+    "num_valid_images": 6
+  }
+}

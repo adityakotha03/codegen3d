@@ -1,0 +1,17 @@
+{
+  "id": "728aee572a5c4d548ac59a232d659b2a",
+  "description": "Red saucepan with a silver-colored, split lid and black handle featuring a red tip.",
+  "clip_similarity": {
+    "average_clip_score": 0.308349609375,
+    "max_clip_score": 0.349609375,
+    "individual_clip_scores": {
+      "3d_bench\\728aee572a5c4d548ac59a232d659b2a\\728aee572a5c4d548ac59a232d659b2a_1.png": 0.2861328125,
+      "3d_bench\\728aee572a5c4d548ac59a232d659b2a\\728aee572a5c4d548ac59a232d659b2a_2.png": 0.349609375,
+      "3d_bench\\728aee572a5c4d548ac59a232d659b2a\\728aee572a5c4d548ac59a232d659b2a_3.png": 0.2958984375,
+      "3d_bench\\728aee572a5c4d548ac59a232d659b2a\\728aee572a5c4d548ac59a232d659b2a_4.png": 0.33544921875,
+      "3d_bench\\728aee572a5c4d548ac59a232d659b2a\\728aee572a5c4d548ac59a232d659b2a_5.png": 0.293212890625,
+      "3d_bench\\728aee572a5c4d548ac59a232d659b2a\\728aee572a5c4d548ac59a232d659b2a_6.png": 0.289794921875
+    },
+    "num_valid_images": 6
+  }
+}

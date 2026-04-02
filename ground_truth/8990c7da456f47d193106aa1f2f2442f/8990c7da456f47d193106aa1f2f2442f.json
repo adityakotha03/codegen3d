@@ -1,0 +1,17 @@
+{
+  "id": "8990c7da456f47d193106aa1f2f2442f",
+  "description": "a yellow and white honeycomb cube.",
+  "clip_similarity": {
+    "average_clip_score": 0.313232421875,
+    "max_clip_score": 0.352783203125,
+    "individual_clip_scores": {
+      "3d_bench\\8990c7da456f47d193106aa1f2f2442f\\8990c7da456f47d193106aa1f2f2442f_1.png": 0.29345703125,
+      "3d_bench\\8990c7da456f47d193106aa1f2f2442f\\8990c7da456f47d193106aa1f2f2442f_2.png": 0.352783203125,
+      "3d_bench\\8990c7da456f47d193106aa1f2f2442f\\8990c7da456f47d193106aa1f2f2442f_3.png": 0.2880859375,
+      "3d_bench\\8990c7da456f47d193106aa1f2f2442f\\8990c7da456f47d193106aa1f2f2442f_4.png": 0.34375,
+      "3d_bench\\8990c7da456f47d193106aa1f2f2442f\\8990c7da456f47d193106aa1f2f2442f_5.png": 0.3017578125,
+      "3d_bench\\8990c7da456f47d193106aa1f2f2442f\\8990c7da456f47d193106aa1f2f2442f_6.png": 0.299560546875
+    },
+    "num_valid_images": 6
+  }
+}

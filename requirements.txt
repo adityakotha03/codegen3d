@@ -1,0 +1,11 @@
+torch
+numpy
+Pillow
+openai-clip
+pandas
+transformers
+python-dotenv
+anthropic
+google-generativeai
+openai
+accelerate

@@ -1,0 +1,17 @@
+{
+  "id": "00daf5abf6d44db9a310b8264ad0e834",
+  "description": "a grey and red t-shirt.",
+  "clip_similarity": {
+    "average_clip_score": 0.2637736002604167,
+    "max_clip_score": 0.318603515625,
+    "individual_clip_scores": {
+      "3d_bench\\00daf5abf6d44db9a310b8264ad0e834\\00daf5abf6d44db9a310b8264ad0e834_1.png": 0.2352294921875,
+      "3d_bench\\00daf5abf6d44db9a310b8264ad0e834\\00daf5abf6d44db9a310b8264ad0e834_2.png": 0.318603515625,
+      "3d_bench\\00daf5abf6d44db9a310b8264ad0e834\\00daf5abf6d44db9a310b8264ad0e834_3.png": 0.2222900390625,
+      "3d_bench\\00daf5abf6d44db9a310b8264ad0e834\\00daf5abf6d44db9a310b8264ad0e834_4.png": 0.312744140625,
+      "3d_bench\\00daf5abf6d44db9a310b8264ad0e834\\00daf5abf6d44db9a310b8264ad0e834_5.png": 0.256591796875,
+      "3d_bench\\00daf5abf6d44db9a310b8264ad0e834\\00daf5abf6d44db9a310b8264ad0e834_6.png": 0.2371826171875
+    },
+    "num_valid_images": 6
+  }
+}

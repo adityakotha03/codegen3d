@@ -1,0 +1,17 @@
+{
+  "id": "5e7e82221f674b09b649b0a890fe3803",
+  "description": "White plastic cup with a straw.",
+  "clip_similarity": {
+    "average_clip_score": 0.2984415690104167,
+    "max_clip_score": 0.33837890625,
+    "individual_clip_scores": {
+      "3d_bench\\5e7e82221f674b09b649b0a890fe3803\\5e7e82221f674b09b649b0a890fe3803_1.png": 0.33837890625,
+      "3d_bench\\5e7e82221f674b09b649b0a890fe3803\\5e7e82221f674b09b649b0a890fe3803_2.png": 0.3203125,
+      "3d_bench\\5e7e82221f674b09b649b0a890fe3803\\5e7e82221f674b09b649b0a890fe3803_3.png": 0.33349609375,
+      "3d_bench\\5e7e82221f674b09b649b0a890fe3803\\5e7e82221f674b09b649b0a890fe3803_4.png": 0.3203125,
+      "3d_bench\\5e7e82221f674b09b649b0a890fe3803\\5e7e82221f674b09b649b0a890fe3803_5.png": 0.238037109375,
+      "3d_bench\\5e7e82221f674b09b649b0a890fe3803\\5e7e82221f674b09b649b0a890fe3803_6.png": 0.2401123046875
+    },
+    "num_valid_images": 6
+  }
+}

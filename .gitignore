@@ -1,0 +1,7 @@
+__pycache__/
+.env
+.DS_Store
+llm/
+
+clip_similarity_results_llm.csv
+gpt4o_judgment.csv

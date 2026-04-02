@@ -1,0 +1,17 @@
+{
+  "id": "b2b57619fe3244d4aafbf1e8639b418f",
+  "description": "White plastic candlestick resembling a long toothpick.",
+  "clip_similarity": {
+    "average_clip_score": 0.2819620768229167,
+    "max_clip_score": 0.333251953125,
+    "individual_clip_scores": {
+      "3d_bench\\b2b57619fe3244d4aafbf1e8639b418f\\b2b57619fe3244d4aafbf1e8639b418f_1.png": 0.332275390625,
+      "3d_bench\\b2b57619fe3244d4aafbf1e8639b418f\\b2b57619fe3244d4aafbf1e8639b418f_2.png": 0.313232421875,
+      "3d_bench\\b2b57619fe3244d4aafbf1e8639b418f\\b2b57619fe3244d4aafbf1e8639b418f_3.png": 0.31201171875,
+      "3d_bench\\b2b57619fe3244d4aafbf1e8639b418f\\b2b57619fe3244d4aafbf1e8639b418f_4.png": 0.333251953125,
+      "3d_bench\\b2b57619fe3244d4aafbf1e8639b418f\\b2b57619fe3244d4aafbf1e8639b418f_5.png": 0.1885986328125,
+      "3d_bench\\b2b57619fe3244d4aafbf1e8639b418f\\b2b57619fe3244d4aafbf1e8639b418f_6.png": 0.21240234375
+    },
+    "num_valid_images": 6
+  }
+}

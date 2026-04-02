@@ -1,0 +1,17 @@
+{
+  "id": "774d076e5ac64aa5a45f0018f18cd927",
+  "description": "low poly model of a red alarm clock.",
+  "clip_similarity": {
+    "average_clip_score": 0.3023274739583333,
+    "max_clip_score": 0.328125,
+    "individual_clip_scores": {
+      "3d_bench\\774d076e5ac64aa5a45f0018f18cd927\\774d076e5ac64aa5a45f0018f18cd927_1.png": 0.306884765625,
+      "3d_bench\\774d076e5ac64aa5a45f0018f18cd927\\774d076e5ac64aa5a45f0018f18cd927_2.png": 0.2890625,
+      "3d_bench\\774d076e5ac64aa5a45f0018f18cd927\\774d076e5ac64aa5a45f0018f18cd927_3.png": 0.310791015625,
+      "3d_bench\\774d076e5ac64aa5a45f0018f18cd927\\774d076e5ac64aa5a45f0018f18cd927_4.png": 0.297607421875,
+      "3d_bench\\774d076e5ac64aa5a45f0018f18cd927\\774d076e5ac64aa5a45f0018f18cd927_5.png": 0.281494140625,
+      "3d_bench\\774d076e5ac64aa5a45f0018f18cd927\\774d076e5ac64aa5a45f0018f18cd927_6.png": 0.328125
+    },
+    "num_valid_images": 6
+  }
+}

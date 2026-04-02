@@ -1,0 +1,17 @@
+{
+  "id": "ae0f4345cb2b4aada051856a7b4a6460",
+  "description": "Royalty-free sunflower for sale.",
+  "clip_similarity": {
+    "average_clip_score": 0.2603556315104167,
+    "max_clip_score": 0.313720703125,
+    "individual_clip_scores": {
+      "3d_bench\\ae0f4345cb2b4aada051856a7b4a6460\\ae0f4345cb2b4aada051856a7b4a6460_1.png": 0.309814453125,
+      "3d_bench\\ae0f4345cb2b4aada051856a7b4a6460\\ae0f4345cb2b4aada051856a7b4a6460_2.png": 0.244140625,
+      "3d_bench\\ae0f4345cb2b4aada051856a7b4a6460\\ae0f4345cb2b4aada051856a7b4a6460_3.png": 0.313720703125,
+      "3d_bench\\ae0f4345cb2b4aada051856a7b4a6460\\ae0f4345cb2b4aada051856a7b4a6460_4.png": 0.2325439453125,
+      "3d_bench\\ae0f4345cb2b4aada051856a7b4a6460\\ae0f4345cb2b4aada051856a7b4a6460_5.png": 0.221435546875,
+      "3d_bench\\ae0f4345cb2b4aada051856a7b4a6460\\ae0f4345cb2b4aada051856a7b4a6460_6.png": 0.240478515625
+    },
+    "num_valid_images": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e13c985857324b48b7dfa4092171d6b6",
+  "description": "a white mattress, piece of bread, and cracker.",
+  "clip_similarity": {
+    "average_clip_score": 0.3153076171875,
+    "max_clip_score": 0.328369140625,
+    "individual_clip_scores": {
+      "3d_bench\\e13c985857324b48b7dfa4092171d6b6\\e13c985857324b48b7dfa4092171d6b6_1.png": 0.310791015625,
+      "3d_bench\\e13c985857324b48b7dfa4092171d6b6\\e13c985857324b48b7dfa4092171d6b6_2.png": 0.314453125,
+      "3d_bench\\e13c985857324b48b7dfa4092171d6b6\\e13c985857324b48b7dfa4092171d6b6_3.png": 0.31884765625,
+      "3d_bench\\e13c985857324b48b7dfa4092171d6b6\\e13c985857324b48b7dfa4092171d6b6_4.png": 0.328369140625,
+      "3d_bench\\e13c985857324b48b7dfa4092171d6b6\\e13c985857324b48b7dfa4092171d6b6_5.png": 0.305419921875,
+      "3d_bench\\e13c985857324b48b7dfa4092171d6b6\\e13c985857324b48b7dfa4092171d6b6_6.png": 0.31396484375
+    },
+    "num_valid_images": 6
+  }
+}

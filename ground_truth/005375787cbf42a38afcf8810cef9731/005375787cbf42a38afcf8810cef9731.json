@@ -1,0 +1,17 @@
+{
+  "id": "005375787cbf42a38afcf8810cef9731",
+  "description": "a white wall featuring a door with a handle and a window.",
+  "clip_similarity": {
+    "average_clip_score": 0.23893229166666666,
+    "max_clip_score": 0.2509765625,
+    "individual_clip_scores": {
+      "3d_bench\\005375787cbf42a38afcf8810cef9731\\005375787cbf42a38afcf8810cef9731_1.png": 0.2440185546875,
+      "3d_bench\\005375787cbf42a38afcf8810cef9731\\005375787cbf42a38afcf8810cef9731_2.png": 0.227783203125,
+      "3d_bench\\005375787cbf42a38afcf8810cef9731\\005375787cbf42a38afcf8810cef9731_3.png": 0.2509765625,
+      "3d_bench\\005375787cbf42a38afcf8810cef9731\\005375787cbf42a38afcf8810cef9731_4.png": 0.2347412109375,
+      "3d_bench\\005375787cbf42a38afcf8810cef9731\\005375787cbf42a38afcf8810cef9731_5.png": 0.2315673828125,
+      "3d_bench\\005375787cbf42a38afcf8810cef9731\\005375787cbf42a38afcf8810cef9731_6.png": 0.2445068359375
+    },
+    "num_valid_images": 6
+  }
+}

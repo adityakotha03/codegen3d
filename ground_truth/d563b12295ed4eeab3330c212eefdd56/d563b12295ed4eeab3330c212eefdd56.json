@@ -1,0 +1,17 @@
+{
+  "id": "d563b12295ed4eeab3330c212eefdd56",
+  "description": "a helmet, black cylinder, and black sphere.",
+  "clip_similarity": {
+    "average_clip_score": 0.2759602864583333,
+    "max_clip_score": 0.3125,
+    "individual_clip_scores": {
+      "3d_bench\\d563b12295ed4eeab3330c212eefdd56\\d563b12295ed4eeab3330c212eefdd56_1.png": 0.271484375,
+      "3d_bench\\d563b12295ed4eeab3330c212eefdd56\\d563b12295ed4eeab3330c212eefdd56_2.png": 0.3125,
+      "3d_bench\\d563b12295ed4eeab3330c212eefdd56\\d563b12295ed4eeab3330c212eefdd56_3.png": 0.2685546875,
+      "3d_bench\\d563b12295ed4eeab3330c212eefdd56\\d563b12295ed4eeab3330c212eefdd56_4.png": 0.263916015625,
+      "3d_bench\\d563b12295ed4eeab3330c212eefdd56\\d563b12295ed4eeab3330c212eefdd56_5.png": 0.257080078125,
+      "3d_bench\\d563b12295ed4eeab3330c212eefdd56\\d563b12295ed4eeab3330c212eefdd56_6.png": 0.2822265625
+    },
+    "num_valid_images": 6
+  }
+}

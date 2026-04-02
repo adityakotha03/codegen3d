@@ -1,0 +1,17 @@
+{
+  "id": "850f96e4ad3a4b4d8eb38c631e51fbb9",
+  "description": "a yellow helmet with a black stripe.",
+  "clip_similarity": {
+    "average_clip_score": 0.2810465494791667,
+    "max_clip_score": 0.290771484375,
+    "individual_clip_scores": {
+      "3d_bench\\850f96e4ad3a4b4d8eb38c631e51fbb9\\850f96e4ad3a4b4d8eb38c631e51fbb9_1.png": 0.290771484375,
+      "3d_bench\\850f96e4ad3a4b4d8eb38c631e51fbb9\\850f96e4ad3a4b4d8eb38c631e51fbb9_2.png": 0.265380859375,
+      "3d_bench\\850f96e4ad3a4b4d8eb38c631e51fbb9\\850f96e4ad3a4b4d8eb38c631e51fbb9_3.png": 0.2841796875,
+      "3d_bench\\850f96e4ad3a4b4d8eb38c631e51fbb9\\850f96e4ad3a4b4d8eb38c631e51fbb9_4.png": 0.274658203125,
+      "3d_bench\\850f96e4ad3a4b4d8eb38c631e51fbb9\\850f96e4ad3a4b4d8eb38c631e51fbb9_5.png": 0.2880859375,
+      "3d_bench\\850f96e4ad3a4b4d8eb38c631e51fbb9\\850f96e4ad3a4b4d8eb38c631e51fbb9_6.png": 0.283203125
+    },
+    "num_valid_images": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cd0e60c7426441dcb6f59ca7f07473af",
+  "description": "a red and white fighter jet.",
+  "clip_similarity": {
+    "average_clip_score": 0.32373046875,
+    "max_clip_score": 0.340576171875,
+    "individual_clip_scores": {
+      "3d_bench\\cd0e60c7426441dcb6f59ca7f07473af\\cd0e60c7426441dcb6f59ca7f07473af_1.png": 0.332275390625,
+      "3d_bench\\cd0e60c7426441dcb6f59ca7f07473af\\cd0e60c7426441dcb6f59ca7f07473af_2.png": 0.283935546875,
+      "3d_bench\\cd0e60c7426441dcb6f59ca7f07473af\\cd0e60c7426441dcb6f59ca7f07473af_3.png": 0.328857421875,
+      "3d_bench\\cd0e60c7426441dcb6f59ca7f07473af\\cd0e60c7426441dcb6f59ca7f07473af_4.png": 0.329833984375,
+      "3d_bench\\cd0e60c7426441dcb6f59ca7f07473af\\cd0e60c7426441dcb6f59ca7f07473af_5.png": 0.326904296875,
+      "3d_bench\\cd0e60c7426441dcb6f59ca7f07473af\\cd0e60c7426441dcb6f59ca7f07473af_6.png": 0.340576171875
+    },
+    "num_valid_images": 6
+  }
+}

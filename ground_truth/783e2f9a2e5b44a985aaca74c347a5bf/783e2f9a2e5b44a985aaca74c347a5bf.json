@@ -1,0 +1,17 @@
+{
+  "id": "783e2f9a2e5b44a985aaca74c347a5bf",
+  "description": "a polka dot milk bottle.",
+  "clip_similarity": {
+    "average_clip_score": 0.2609049479166667,
+    "max_clip_score": 0.298828125,
+    "individual_clip_scores": {
+      "3d_bench\\783e2f9a2e5b44a985aaca74c347a5bf\\783e2f9a2e5b44a985aaca74c347a5bf_1.png": 0.27587890625,
+      "3d_bench\\783e2f9a2e5b44a985aaca74c347a5bf\\783e2f9a2e5b44a985aaca74c347a5bf_2.png": 0.298828125,
+      "3d_bench\\783e2f9a2e5b44a985aaca74c347a5bf\\783e2f9a2e5b44a985aaca74c347a5bf_3.png": 0.297607421875,
+      "3d_bench\\783e2f9a2e5b44a985aaca74c347a5bf\\783e2f9a2e5b44a985aaca74c347a5bf_4.png": 0.283447265625,
+      "3d_bench\\783e2f9a2e5b44a985aaca74c347a5bf\\783e2f9a2e5b44a985aaca74c347a5bf_5.png": 0.1903076171875,
+      "3d_bench\\783e2f9a2e5b44a985aaca74c347a5bf\\783e2f9a2e5b44a985aaca74c347a5bf_6.png": 0.2193603515625
+    },
+    "num_valid_images": 6
+  }
+}

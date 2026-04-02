@@ -1,0 +1,17 @@
+{
+  "id": "a077fd75db084974b273675dd6c5db69",
+  "description": "wooden book model with an old appearance.",
+  "clip_similarity": {
+    "average_clip_score": 0.2850341796875,
+    "max_clip_score": 0.310791015625,
+    "individual_clip_scores": {
+      "3d_bench\\a077fd75db084974b273675dd6c5db69\\a077fd75db084974b273675dd6c5db69_1.png": 0.310791015625,
+      "3d_bench\\a077fd75db084974b273675dd6c5db69\\a077fd75db084974b273675dd6c5db69_2.png": 0.28662109375,
+      "3d_bench\\a077fd75db084974b273675dd6c5db69\\a077fd75db084974b273675dd6c5db69_3.png": 0.26025390625,
+      "3d_bench\\a077fd75db084974b273675dd6c5db69\\a077fd75db084974b273675dd6c5db69_4.png": 0.260009765625,
+      "3d_bench\\a077fd75db084974b273675dd6c5db69\\a077fd75db084974b273675dd6c5db69_5.png": 0.290771484375,
+      "3d_bench\\a077fd75db084974b273675dd6c5db69\\a077fd75db084974b273675dd6c5db69_6.png": 0.3017578125
+    },
+    "num_valid_images": 6
+  }
+}

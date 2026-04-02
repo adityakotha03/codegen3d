@@ -1,0 +1,17 @@
+{
+  "id": "a5b86c0fe54447268994e56967230f80",
+  "description": "Rectangular card with rounded corners, predominantly white and yellow with black accents, featuring text, barcode, QR code, and hexagonal patterns.",
+  "clip_similarity": {
+    "average_clip_score": 0.3059895833333333,
+    "max_clip_score": 0.340576171875,
+    "individual_clip_scores": {
+      "3d_bench\\a5b86c0fe54447268994e56967230f80\\a5b86c0fe54447268994e56967230f80_1.png": 0.318603515625,
+      "3d_bench\\a5b86c0fe54447268994e56967230f80\\a5b86c0fe54447268994e56967230f80_2.png": 0.29638671875,
+      "3d_bench\\a5b86c0fe54447268994e56967230f80\\a5b86c0fe54447268994e56967230f80_3.png": 0.304443359375,
+      "3d_bench\\a5b86c0fe54447268994e56967230f80\\a5b86c0fe54447268994e56967230f80_4.png": 0.29541015625,
+      "3d_bench\\a5b86c0fe54447268994e56967230f80\\a5b86c0fe54447268994e56967230f80_5.png": 0.340576171875,
+      "3d_bench\\a5b86c0fe54447268994e56967230f80\\a5b86c0fe54447268994e56967230f80_6.png": 0.280517578125
+    },
+    "num_valid_images": 6
+  }
+}

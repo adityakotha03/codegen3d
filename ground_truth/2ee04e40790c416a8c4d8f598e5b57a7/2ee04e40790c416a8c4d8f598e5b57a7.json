@@ -1,0 +1,17 @@
+{
+  "id": "2ee04e40790c416a8c4d8f598e5b57a7",
+  "description": "Coconut cup with straw, made of straw and hay,",
+  "clip_similarity": {
+    "average_clip_score": 0.2633056640625,
+    "max_clip_score": 0.29931640625,
+    "individual_clip_scores": {
+      "3d_bench\\2ee04e40790c416a8c4d8f598e5b57a7\\2ee04e40790c416a8c4d8f598e5b57a7_1.png": 0.272216796875,
+      "3d_bench\\2ee04e40790c416a8c4d8f598e5b57a7\\2ee04e40790c416a8c4d8f598e5b57a7_2.png": 0.2724609375,
+      "3d_bench\\2ee04e40790c416a8c4d8f598e5b57a7\\2ee04e40790c416a8c4d8f598e5b57a7_3.png": 0.29931640625,
+      "3d_bench\\2ee04e40790c416a8c4d8f598e5b57a7\\2ee04e40790c416a8c4d8f598e5b57a7_4.png": 0.27099609375,
+      "3d_bench\\2ee04e40790c416a8c4d8f598e5b57a7\\2ee04e40790c416a8c4d8f598e5b57a7_5.png": 0.252197265625,
+      "3d_bench\\2ee04e40790c416a8c4d8f598e5b57a7\\2ee04e40790c416a8c4d8f598e5b57a7_6.png": 0.212646484375
+    },
+    "num_valid_images": 6
+  }
+}

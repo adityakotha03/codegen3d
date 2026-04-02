@@ -1,0 +1,17 @@
+{
+  "id": "7b5f0fc68ce34c78a98a1454597a8897",
+  "description": "a bed with a pink cover and pillows, accompanied by a couch with a pink cover and a beige pillow.",
+  "clip_similarity": {
+    "average_clip_score": 0.2707926432291667,
+    "max_clip_score": 0.31298828125,
+    "individual_clip_scores": {
+      "3d_bench\\7b5f0fc68ce34c78a98a1454597a8897\\7b5f0fc68ce34c78a98a1454597a8897_1.png": 0.31298828125,
+      "3d_bench\\7b5f0fc68ce34c78a98a1454597a8897\\7b5f0fc68ce34c78a98a1454597a8897_2.png": 0.26953125,
+      "3d_bench\\7b5f0fc68ce34c78a98a1454597a8897\\7b5f0fc68ce34c78a98a1454597a8897_3.png": 0.2998046875,
+      "3d_bench\\7b5f0fc68ce34c78a98a1454597a8897\\7b5f0fc68ce34c78a98a1454597a8897_4.png": 0.25634765625,
+      "3d_bench\\7b5f0fc68ce34c78a98a1454597a8897\\7b5f0fc68ce34c78a98a1454597a8897_5.png": 0.265380859375,
+      "3d_bench\\7b5f0fc68ce34c78a98a1454597a8897\\7b5f0fc68ce34c78a98a1454597a8897_6.png": 0.220703125
+    },
+    "num_valid_images": 6
+  }
+}

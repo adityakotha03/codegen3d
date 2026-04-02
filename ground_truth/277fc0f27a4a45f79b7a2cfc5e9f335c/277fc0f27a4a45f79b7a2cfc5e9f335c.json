@@ -1,0 +1,17 @@
+{
+  "id": "277fc0f27a4a45f79b7a2cfc5e9f335c",
+  "description": "a white faceted basket with two arching handles.",
+  "clip_similarity": {
+    "average_clip_score": 0.24039713541666666,
+    "max_clip_score": 0.271484375,
+    "individual_clip_scores": {
+      "3d_bench\\277fc0f27a4a45f79b7a2cfc5e9f335c\\277fc0f27a4a45f79b7a2cfc5e9f335c_1.png": 0.271240234375,
+      "3d_bench\\277fc0f27a4a45f79b7a2cfc5e9f335c\\277fc0f27a4a45f79b7a2cfc5e9f335c_2.png": 0.233642578125,
+      "3d_bench\\277fc0f27a4a45f79b7a2cfc5e9f335c\\277fc0f27a4a45f79b7a2cfc5e9f335c_3.png": 0.271484375,
+      "3d_bench\\277fc0f27a4a45f79b7a2cfc5e9f335c\\277fc0f27a4a45f79b7a2cfc5e9f335c_4.png": 0.230712890625,
+      "3d_bench\\277fc0f27a4a45f79b7a2cfc5e9f335c\\277fc0f27a4a45f79b7a2cfc5e9f335c_5.png": 0.2137451171875,
+      "3d_bench\\277fc0f27a4a45f79b7a2cfc5e9f335c\\277fc0f27a4a45f79b7a2cfc5e9f335c_6.png": 0.2215576171875
+    },
+    "num_valid_images": 6
+  }
+}

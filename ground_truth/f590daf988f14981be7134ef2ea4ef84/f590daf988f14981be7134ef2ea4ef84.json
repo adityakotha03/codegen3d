@@ -1,0 +1,17 @@
+{
+  "id": "f590daf988f14981be7134ef2ea4ef84",
+  "description": "a black wireless router with a logo on it",
+  "clip_similarity": {
+    "average_clip_score": 0.2893269856770833,
+    "max_clip_score": 0.318359375,
+    "individual_clip_scores": {
+      "3d_bench\\f590daf988f14981be7134ef2ea4ef84\\f590daf988f14981be7134ef2ea4ef84_1.png": 0.306640625,
+      "3d_bench\\f590daf988f14981be7134ef2ea4ef84\\f590daf988f14981be7134ef2ea4ef84_2.png": 0.318359375,
+      "3d_bench\\f590daf988f14981be7134ef2ea4ef84\\f590daf988f14981be7134ef2ea4ef84_3.png": 0.2939453125,
+      "3d_bench\\f590daf988f14981be7134ef2ea4ef84\\f590daf988f14981be7134ef2ea4ef84_4.png": 0.314697265625,
+      "3d_bench\\f590daf988f14981be7134ef2ea4ef84\\f590daf988f14981be7134ef2ea4ef84_5.png": 0.265380859375,
+      "3d_bench\\f590daf988f14981be7134ef2ea4ef84\\f590daf988f14981be7134ef2ea4ef84_6.png": 0.2369384765625
+    },
+    "num_valid_images": 6
+  }
+}

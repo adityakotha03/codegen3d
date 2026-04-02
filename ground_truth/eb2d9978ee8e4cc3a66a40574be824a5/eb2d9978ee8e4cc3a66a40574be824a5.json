@@ -1,0 +1,17 @@
+{
+  "id": "eb2d9978ee8e4cc3a66a40574be824a5",
+  "description": "Wheelbarrow - Royalty Free",
+  "clip_similarity": {
+    "average_clip_score": 0.25067138671875,
+    "max_clip_score": 0.277587890625,
+    "individual_clip_scores": {
+      "3d_bench\\eb2d9978ee8e4cc3a66a40574be824a5\\eb2d9978ee8e4cc3a66a40574be824a5_1.png": 0.259521484375,
+      "3d_bench\\eb2d9978ee8e4cc3a66a40574be824a5\\eb2d9978ee8e4cc3a66a40574be824a5_2.png": 0.252197265625,
+      "3d_bench\\eb2d9978ee8e4cc3a66a40574be824a5\\eb2d9978ee8e4cc3a66a40574be824a5_3.png": 0.277587890625,
+      "3d_bench\\eb2d9978ee8e4cc3a66a40574be824a5\\eb2d9978ee8e4cc3a66a40574be824a5_4.png": 0.259521484375,
+      "3d_bench\\eb2d9978ee8e4cc3a66a40574be824a5\\eb2d9978ee8e4cc3a66a40574be824a5_5.png": 0.2269287109375,
+      "3d_bench\\eb2d9978ee8e4cc3a66a40574be824a5\\eb2d9978ee8e4cc3a66a40574be824a5_6.png": 0.228271484375
+    },
+    "num_valid_images": 6
+  }
+}

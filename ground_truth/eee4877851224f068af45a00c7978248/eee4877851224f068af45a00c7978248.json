@@ -1,0 +1,17 @@
+{
+  "id": "eee4877851224f068af45a00c7978248",
+  "description": "a square, grey metal wall bracket with a mounted hook, functioning as a toilet holder.",
+  "clip_similarity": {
+    "average_clip_score": 0.2660929361979167,
+    "max_clip_score": 0.306396484375,
+    "individual_clip_scores": {
+      "3d_bench\\eee4877851224f068af45a00c7978248\\eee4877851224f068af45a00c7978248_1.png": 0.30419921875,
+      "3d_bench\\eee4877851224f068af45a00c7978248\\eee4877851224f068af45a00c7978248_2.png": 0.296875,
+      "3d_bench\\eee4877851224f068af45a00c7978248\\eee4877851224f068af45a00c7978248_3.png": 0.306396484375,
+      "3d_bench\\eee4877851224f068af45a00c7978248\\eee4877851224f068af45a00c7978248_4.png": 0.244873046875,
+      "3d_bench\\eee4877851224f068af45a00c7978248\\eee4877851224f068af45a00c7978248_5.png": 0.2197265625,
+      "3d_bench\\eee4877851224f068af45a00c7978248\\eee4877851224f068af45a00c7978248_6.png": 0.2244873046875
+    },
+    "num_valid_images": 6
+  }
+}

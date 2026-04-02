@@ -1,0 +1,17 @@
+{
+  "id": "d2979d2c1316486c8c02f19e119b5675",
+  "description": "A white martini glass with a red drink and a slice of lime.",
+  "clip_similarity": {
+    "average_clip_score": 0.3068033854166667,
+    "max_clip_score": 0.3388671875,
+    "individual_clip_scores": {
+      "3d_bench\\d2979d2c1316486c8c02f19e119b5675\\d2979d2c1316486c8c02f19e119b5675_1.png": 0.325927734375,
+      "3d_bench\\d2979d2c1316486c8c02f19e119b5675\\d2979d2c1316486c8c02f19e119b5675_2.png": 0.3369140625,
+      "3d_bench\\d2979d2c1316486c8c02f19e119b5675\\d2979d2c1316486c8c02f19e119b5675_3.png": 0.323486328125,
+      "3d_bench\\d2979d2c1316486c8c02f19e119b5675\\d2979d2c1316486c8c02f19e119b5675_4.png": 0.3388671875,
+      "3d_bench\\d2979d2c1316486c8c02f19e119b5675\\d2979d2c1316486c8c02f19e119b5675_5.png": 0.289306640625,
+      "3d_bench\\d2979d2c1316486c8c02f19e119b5675\\d2979d2c1316486c8c02f19e119b5675_6.png": 0.226318359375
+    },
+    "num_valid_images": 6
+  }
+}

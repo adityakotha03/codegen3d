@@ -1,0 +1,17 @@
+{
+  "id": "0202ec72baf548bb957406ed2d88961d",
+  "description": "a candle in a green holder.",
+  "clip_similarity": {
+    "average_clip_score": 0.3019816080729167,
+    "max_clip_score": 0.33251953125,
+    "individual_clip_scores": {
+      "3d_bench\\0202ec72baf548bb957406ed2d88961d\\0202ec72baf548bb957406ed2d88961d_1.png": 0.332275390625,
+      "3d_bench\\0202ec72baf548bb957406ed2d88961d\\0202ec72baf548bb957406ed2d88961d_2.png": 0.33251953125,
+      "3d_bench\\0202ec72baf548bb957406ed2d88961d\\0202ec72baf548bb957406ed2d88961d_3.png": 0.325927734375,
+      "3d_bench\\0202ec72baf548bb957406ed2d88961d\\0202ec72baf548bb957406ed2d88961d_4.png": 0.3291015625,
+      "3d_bench\\0202ec72baf548bb957406ed2d88961d\\0202ec72baf548bb957406ed2d88961d_5.png": 0.253662109375,
+      "3d_bench\\0202ec72baf548bb957406ed2d88961d\\0202ec72baf548bb957406ed2d88961d_6.png": 0.2384033203125
+    },
+    "num_valid_images": 6
+  }
+}

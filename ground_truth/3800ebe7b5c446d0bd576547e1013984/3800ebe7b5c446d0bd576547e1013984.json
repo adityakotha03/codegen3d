@@ -1,0 +1,17 @@
+{
+  "id": "3800ebe7b5c446d0bd576547e1013984",
+  "description": "a yellow spiked bus, compatible with 3ds Max and Maya.",
+  "clip_similarity": {
+    "average_clip_score": 0.3225504557291667,
+    "max_clip_score": 0.3701171875,
+    "individual_clip_scores": {
+      "3d_bench\\3800ebe7b5c446d0bd576547e1013984\\3800ebe7b5c446d0bd576547e1013984_1.png": 0.369873046875,
+      "3d_bench\\3800ebe7b5c446d0bd576547e1013984\\3800ebe7b5c446d0bd576547e1013984_2.png": 0.299560546875,
+      "3d_bench\\3800ebe7b5c446d0bd576547e1013984\\3800ebe7b5c446d0bd576547e1013984_3.png": 0.3701171875,
+      "3d_bench\\3800ebe7b5c446d0bd576547e1013984\\3800ebe7b5c446d0bd576547e1013984_4.png": 0.360595703125,
+      "3d_bench\\3800ebe7b5c446d0bd576547e1013984\\3800ebe7b5c446d0bd576547e1013984_5.png": 0.275634765625,
+      "3d_bench\\3800ebe7b5c446d0bd576547e1013984\\3800ebe7b5c446d0bd576547e1013984_6.png": 0.259521484375
+    },
+    "num_valid_images": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e5e87ddbf3f6470384bef58431351e2a",
+  "description": "A white and pink mug featuring a purple-haired anime character.",
+  "clip_similarity": {
+    "average_clip_score": 0.2660319010416667,
+    "max_clip_score": 0.35595703125,
+    "individual_clip_scores": {
+      "3d_bench\\e5e87ddbf3f6470384bef58431351e2a\\e5e87ddbf3f6470384bef58431351e2a_1.png": 0.223876953125,
+      "3d_bench\\e5e87ddbf3f6470384bef58431351e2a\\e5e87ddbf3f6470384bef58431351e2a_2.png": 0.30712890625,
+      "3d_bench\\e5e87ddbf3f6470384bef58431351e2a\\e5e87ddbf3f6470384bef58431351e2a_3.png": 0.249755859375,
+      "3d_bench\\e5e87ddbf3f6470384bef58431351e2a\\e5e87ddbf3f6470384bef58431351e2a_4.png": 0.35595703125,
+      "3d_bench\\e5e87ddbf3f6470384bef58431351e2a\\e5e87ddbf3f6470384bef58431351e2a_5.png": 0.2344970703125,
+      "3d_bench\\e5e87ddbf3f6470384bef58431351e2a\\e5e87ddbf3f6470384bef58431351e2a_6.png": 0.2249755859375
+    },
+    "num_valid_images": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "77d37c2648b647de896108e2bd95d21e",
+  "description": "pixelated black bird with yellow eyes and beak",
+  "clip_similarity": {
+    "average_clip_score": 0.2754923502604167,
+    "max_clip_score": 0.328369140625,
+    "individual_clip_scores": {
+      "3d_bench\\77d37c2648b647de896108e2bd95d21e\\77d37c2648b647de896108e2bd95d21e_1.png": 0.31640625,
+      "3d_bench\\77d37c2648b647de896108e2bd95d21e\\77d37c2648b647de896108e2bd95d21e_2.png": 0.270263671875,
+      "3d_bench\\77d37c2648b647de896108e2bd95d21e\\77d37c2648b647de896108e2bd95d21e_3.png": 0.328369140625,
+      "3d_bench\\77d37c2648b647de896108e2bd95d21e\\77d37c2648b647de896108e2bd95d21e_4.png": 0.2379150390625,
+      "3d_bench\\77d37c2648b647de896108e2bd95d21e\\77d37c2648b647de896108e2bd95d21e_5.png": 0.2470703125,
+      "3d_bench\\77d37c2648b647de896108e2bd95d21e\\77d37c2648b647de896108e2bd95d21e_6.png": 0.2529296875
+    },
+    "num_valid_images": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "c8a67ebe663544dd9dca484c16f7f21f",
+  "description": "a mattress, wooden table, notepad, and beige sheet of paper.",
+  "clip_similarity": {
+    "average_clip_score": 0.312744140625,
+    "max_clip_score": 0.343994140625,
+    "individual_clip_scores": {
+      "3d_bench\\c8a67ebe663544dd9dca484c16f7f21f\\c8a67ebe663544dd9dca484c16f7f21f_1.png": 0.332763671875,
+      "3d_bench\\c8a67ebe663544dd9dca484c16f7f21f\\c8a67ebe663544dd9dca484c16f7f21f_2.png": 0.343994140625,
+      "3d_bench\\c8a67ebe663544dd9dca484c16f7f21f\\c8a67ebe663544dd9dca484c16f7f21f_3.png": 0.32763671875,
+      "3d_bench\\c8a67ebe663544dd9dca484c16f7f21f\\c8a67ebe663544dd9dca484c16f7f21f_4.png": 0.306396484375,
+      "3d_bench\\c8a67ebe663544dd9dca484c16f7f21f\\c8a67ebe663544dd9dca484c16f7f21f_5.png": 0.2919921875,
+      "3d_bench\\c8a67ebe663544dd9dca484c16f7f21f\\c8a67ebe663544dd9dca484c16f7f21f_6.png": 0.273681640625
+    },
+    "num_valid_images": 6
+  }
+}

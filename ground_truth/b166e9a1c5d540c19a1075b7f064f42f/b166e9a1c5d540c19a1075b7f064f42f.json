@@ -1,0 +1,17 @@
+{
+  "id": "b166e9a1c5d540c19a1075b7f064f42f",
+  "description": "a lidded trash can.",
+  "clip_similarity": {
+    "average_clip_score": 0.2744954427083333,
+    "max_clip_score": 0.3037109375,
+    "individual_clip_scores": {
+      "3d_bench\\b166e9a1c5d540c19a1075b7f064f42f\\b166e9a1c5d540c19a1075b7f064f42f_1.png": 0.298828125,
+      "3d_bench\\b166e9a1c5d540c19a1075b7f064f42f\\b166e9a1c5d540c19a1075b7f064f42f_2.png": 0.3037109375,
+      "3d_bench\\b166e9a1c5d540c19a1075b7f064f42f\\b166e9a1c5d540c19a1075b7f064f42f_3.png": 0.287841796875,
+      "3d_bench\\b166e9a1c5d540c19a1075b7f064f42f\\b166e9a1c5d540c19a1075b7f064f42f_4.png": 0.302978515625,
+      "3d_bench\\b166e9a1c5d540c19a1075b7f064f42f\\b166e9a1c5d540c19a1075b7f064f42f_5.png": 0.2381591796875,
+      "3d_bench\\b166e9a1c5d540c19a1075b7f064f42f\\b166e9a1c5d540c19a1075b7f064f42f_6.png": 0.2154541015625
+    },
+    "num_valid_images": 6
+  }
+}

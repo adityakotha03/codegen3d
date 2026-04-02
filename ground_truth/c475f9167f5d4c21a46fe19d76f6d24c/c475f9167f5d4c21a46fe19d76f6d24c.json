@@ -1,0 +1,17 @@
+{
+  "id": "c475f9167f5d4c21a46fe19d76f6d24c",
+  "description": "a wooden frame featuring a black and white geometric pattern, wire mesh, and shattered glass elements on a wood-paneled wall.",
+  "clip_similarity": {
+    "average_clip_score": 0.21518961588541666,
+    "max_clip_score": 0.281494140625,
+    "individual_clip_scores": {
+      "3d_bench\\c475f9167f5d4c21a46fe19d76f6d24c\\c475f9167f5d4c21a46fe19d76f6d24c_1.png": 0.1915283203125,
+      "3d_bench\\c475f9167f5d4c21a46fe19d76f6d24c\\c475f9167f5d4c21a46fe19d76f6d24c_2.png": 0.2257080078125,
+      "3d_bench\\c475f9167f5d4c21a46fe19d76f6d24c\\c475f9167f5d4c21a46fe19d76f6d24c_3.png": 0.181396484375,
+      "3d_bench\\c475f9167f5d4c21a46fe19d76f6d24c\\c475f9167f5d4c21a46fe19d76f6d24c_4.png": 0.281494140625,
+      "3d_bench\\c475f9167f5d4c21a46fe19d76f6d24c\\c475f9167f5d4c21a46fe19d76f6d24c_5.png": 0.2000732421875,
+      "3d_bench\\c475f9167f5d4c21a46fe19d76f6d24c\\c475f9167f5d4c21a46fe19d76f6d24c_6.png": 0.2109375
+    },
+    "num_valid_images": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "eb545fbd84fe442ab0706b8bf5be1bd1",
+  "description": "A set of white, concave octagonal platforms with a subtly raised edge.",
+  "clip_similarity": {
+    "average_clip_score": 0.2442626953125,
+    "max_clip_score": 0.25341796875,
+    "individual_clip_scores": {
+      "3d_bench\\eb545fbd84fe442ab0706b8bf5be1bd1\\eb545fbd84fe442ab0706b8bf5be1bd1_1.png": 0.25341796875,
+      "3d_bench\\eb545fbd84fe442ab0706b8bf5be1bd1\\eb545fbd84fe442ab0706b8bf5be1bd1_2.png": 0.253173828125,
+      "3d_bench\\eb545fbd84fe442ab0706b8bf5be1bd1\\eb545fbd84fe442ab0706b8bf5be1bd1_3.png": 0.2529296875,
+      "3d_bench\\eb545fbd84fe442ab0706b8bf5be1bd1\\eb545fbd84fe442ab0706b8bf5be1bd1_4.png": 0.253173828125,
+      "3d_bench\\eb545fbd84fe442ab0706b8bf5be1bd1\\eb545fbd84fe442ab0706b8bf5be1bd1_5.png": 0.22314453125,
+      "3d_bench\\eb545fbd84fe442ab0706b8bf5be1bd1\\eb545fbd84fe442ab0706b8bf5be1bd1_6.png": 0.229736328125
+    },
+    "num_valid_images": 6
+  }
+}

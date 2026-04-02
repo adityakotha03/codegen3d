@@ -1,0 +1,17 @@
+{
+  "id": "809fab32f5c94cc5916fbd00b7d9f659",
+  "description": "a loaf of bread.",
+  "clip_similarity": {
+    "average_clip_score": 0.24367268880208334,
+    "max_clip_score": 0.2705078125,
+    "individual_clip_scores": {
+      "3d_bench\\809fab32f5c94cc5916fbd00b7d9f659\\809fab32f5c94cc5916fbd00b7d9f659_1.png": 0.254150390625,
+      "3d_bench\\809fab32f5c94cc5916fbd00b7d9f659\\809fab32f5c94cc5916fbd00b7d9f659_2.png": 0.2705078125,
+      "3d_bench\\809fab32f5c94cc5916fbd00b7d9f659\\809fab32f5c94cc5916fbd00b7d9f659_3.png": 0.2457275390625,
+      "3d_bench\\809fab32f5c94cc5916fbd00b7d9f659\\809fab32f5c94cc5916fbd00b7d9f659_4.png": 0.2442626953125,
+      "3d_bench\\809fab32f5c94cc5916fbd00b7d9f659\\809fab32f5c94cc5916fbd00b7d9f659_5.png": 0.2303466796875,
+      "3d_bench\\809fab32f5c94cc5916fbd00b7d9f659\\809fab32f5c94cc5916fbd00b7d9f659_6.png": 0.217041015625
+    },
+    "num_valid_images": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "b9cbffb2c34f4771a6490c65886667a1",
+  "description": "a pink cube.",
+  "clip_similarity": {
+    "average_clip_score": 0.3005777994791667,
+    "max_clip_score": 0.308837890625,
+    "individual_clip_scores": {
+      "3d_bench\\b9cbffb2c34f4771a6490c65886667a1\\b9cbffb2c34f4771a6490c65886667a1_1.png": 0.307861328125,
+      "3d_bench\\b9cbffb2c34f4771a6490c65886667a1\\b9cbffb2c34f4771a6490c65886667a1_2.png": 0.308837890625,
+      "3d_bench\\b9cbffb2c34f4771a6490c65886667a1\\b9cbffb2c34f4771a6490c65886667a1_3.png": 0.300048828125,
+      "3d_bench\\b9cbffb2c34f4771a6490c65886667a1\\b9cbffb2c34f4771a6490c65886667a1_4.png": 0.29833984375,
+      "3d_bench\\b9cbffb2c34f4771a6490c65886667a1\\b9cbffb2c34f4771a6490c65886667a1_5.png": 0.2919921875,
+      "3d_bench\\b9cbffb2c34f4771a6490c65886667a1\\b9cbffb2c34f4771a6490c65886667a1_6.png": 0.29638671875
+    },
+    "num_valid_images": 6
+  }
+}

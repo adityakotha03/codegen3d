@@ -1,0 +1,17 @@
+{
+  "id": "c3e73a5008ec4f159e4ff047b5d9904b",
+  "description": "A low-poly peach model with pink and orange colors.",
+  "clip_similarity": {
+    "average_clip_score": 0.3255615234375,
+    "max_clip_score": 0.348876953125,
+    "individual_clip_scores": {
+      "3d_bench\\c3e73a5008ec4f159e4ff047b5d9904b\\c3e73a5008ec4f159e4ff047b5d9904b_1.png": 0.328369140625,
+      "3d_bench\\c3e73a5008ec4f159e4ff047b5d9904b\\c3e73a5008ec4f159e4ff047b5d9904b_2.png": 0.337158203125,
+      "3d_bench\\c3e73a5008ec4f159e4ff047b5d9904b\\c3e73a5008ec4f159e4ff047b5d9904b_3.png": 0.3349609375,
+      "3d_bench\\c3e73a5008ec4f159e4ff047b5d9904b\\c3e73a5008ec4f159e4ff047b5d9904b_4.png": 0.348876953125,
+      "3d_bench\\c3e73a5008ec4f159e4ff047b5d9904b\\c3e73a5008ec4f159e4ff047b5d9904b_5.png": 0.296875,
+      "3d_bench\\c3e73a5008ec4f159e4ff047b5d9904b\\c3e73a5008ec4f159e4ff047b5d9904b_6.png": 0.30712890625
+    },
+    "num_valid_images": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8a39725a0bca47f88a7996619b5617e6",
+  "description": "A black dog with a red bandana and collar.",
+  "clip_similarity": {
+    "average_clip_score": 0.2790934244791667,
+    "max_clip_score": 0.34033203125,
+    "individual_clip_scores": {
+      "3d_bench\\8a39725a0bca47f88a7996619b5617e6\\8a39725a0bca47f88a7996619b5617e6_1.png": 0.324462890625,
+      "3d_bench\\8a39725a0bca47f88a7996619b5617e6\\8a39725a0bca47f88a7996619b5617e6_2.png": 0.34033203125,
+      "3d_bench\\8a39725a0bca47f88a7996619b5617e6\\8a39725a0bca47f88a7996619b5617e6_3.png": 0.32470703125,
+      "3d_bench\\8a39725a0bca47f88a7996619b5617e6\\8a39725a0bca47f88a7996619b5617e6_4.png": 0.213623046875,
+      "3d_bench\\8a39725a0bca47f88a7996619b5617e6\\8a39725a0bca47f88a7996619b5617e6_5.png": 0.232666015625,
+      "3d_bench\\8a39725a0bca47f88a7996619b5617e6\\8a39725a0bca47f88a7996619b5617e6_6.png": 0.23876953125
+    },
+    "num_valid_images": 6
+  }
+}

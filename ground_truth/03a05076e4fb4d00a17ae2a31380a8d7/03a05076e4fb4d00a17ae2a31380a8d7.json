@@ -1,0 +1,17 @@
+{
+  "id": "03a05076e4fb4d00a17ae2a31380a8d7",
+  "description": "a small brown octagonal side table with three legs.",
+  "clip_similarity": {
+    "average_clip_score": 0.28778076171875,
+    "max_clip_score": 0.31689453125,
+    "individual_clip_scores": {
+      "3d_bench\\03a05076e4fb4d00a17ae2a31380a8d7\\03a05076e4fb4d00a17ae2a31380a8d7_1.png": 0.31689453125,
+      "3d_bench\\03a05076e4fb4d00a17ae2a31380a8d7\\03a05076e4fb4d00a17ae2a31380a8d7_2.png": 0.31005859375,
+      "3d_bench\\03a05076e4fb4d00a17ae2a31380a8d7\\03a05076e4fb4d00a17ae2a31380a8d7_3.png": 0.31640625,
+      "3d_bench\\03a05076e4fb4d00a17ae2a31380a8d7\\03a05076e4fb4d00a17ae2a31380a8d7_4.png": 0.309814453125,
+      "3d_bench\\03a05076e4fb4d00a17ae2a31380a8d7\\03a05076e4fb4d00a17ae2a31380a8d7_5.png": 0.240478515625,
+      "3d_bench\\03a05076e4fb4d00a17ae2a31380a8d7\\03a05076e4fb4d00a17ae2a31380a8d7_6.png": 0.2330322265625
+    },
+    "num_valid_images": 6
+  }
+}

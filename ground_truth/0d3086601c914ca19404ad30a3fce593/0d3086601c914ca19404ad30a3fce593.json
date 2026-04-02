@@ -1,0 +1,17 @@
+{
+  "id": "0d3086601c914ca19404ad30a3fce593",
+  "description": "Harlequin's Conquest Nintendo DS game box featuring a woman on the cover with a green background.",
+  "clip_similarity": {
+    "average_clip_score": 0.24432373046875,
+    "max_clip_score": 0.310302734375,
+    "individual_clip_scores": {
+      "3d_bench\\0d3086601c914ca19404ad30a3fce593\\0d3086601c914ca19404ad30a3fce593_1.png": 0.232177734375,
+      "3d_bench\\0d3086601c914ca19404ad30a3fce593\\0d3086601c914ca19404ad30a3fce593_2.png": 0.281494140625,
+      "3d_bench\\0d3086601c914ca19404ad30a3fce593\\0d3086601c914ca19404ad30a3fce593_3.png": 0.2337646484375,
+      "3d_bench\\0d3086601c914ca19404ad30a3fce593\\0d3086601c914ca19404ad30a3fce593_4.png": 0.310302734375,
+      "3d_bench\\0d3086601c914ca19404ad30a3fce593\\0d3086601c914ca19404ad30a3fce593_5.png": 0.2205810546875,
+      "3d_bench\\0d3086601c914ca19404ad30a3fce593\\0d3086601c914ca19404ad30a3fce593_6.png": 0.1876220703125
+    },
+    "num_valid_images": 6
+  }
+}

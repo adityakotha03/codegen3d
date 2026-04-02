@@ -1,0 +1,17 @@
+{
+  "id": "eba59cad60684ebba2925e35eeba7940",
+  "description": "white vase or jug resembling a paper bag or bottle.",
+  "clip_similarity": {
+    "average_clip_score": 0.28375244140625,
+    "max_clip_score": 0.343505859375,
+    "individual_clip_scores": {
+      "3d_bench\\eba59cad60684ebba2925e35eeba7940\\eba59cad60684ebba2925e35eeba7940_1.png": 0.339111328125,
+      "3d_bench\\eba59cad60684ebba2925e35eeba7940\\eba59cad60684ebba2925e35eeba7940_2.png": 0.2958984375,
+      "3d_bench\\eba59cad60684ebba2925e35eeba7940\\eba59cad60684ebba2925e35eeba7940_3.png": 0.343505859375,
+      "3d_bench\\eba59cad60684ebba2925e35eeba7940\\eba59cad60684ebba2925e35eeba7940_4.png": 0.26416015625,
+      "3d_bench\\eba59cad60684ebba2925e35eeba7940\\eba59cad60684ebba2925e35eeba7940_5.png": 0.2293701171875,
+      "3d_bench\\eba59cad60684ebba2925e35eeba7940\\eba59cad60684ebba2925e35eeba7940_6.png": 0.23046875
+    },
+    "num_valid_images": 6
+  }
+}

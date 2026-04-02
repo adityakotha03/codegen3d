@@ -1,0 +1,17 @@
+{
+  "id": "c5bd8cbfea19467ab10d6ed3b1a7310b",
+  "description": "Gramophone for sale",
+  "clip_similarity": {
+    "average_clip_score": 0.24379475911458334,
+    "max_clip_score": 0.280029296875,
+    "individual_clip_scores": {
+      "3d_bench\\c5bd8cbfea19467ab10d6ed3b1a7310b\\c5bd8cbfea19467ab10d6ed3b1a7310b_1.png": 0.2734375,
+      "3d_bench\\c5bd8cbfea19467ab10d6ed3b1a7310b\\c5bd8cbfea19467ab10d6ed3b1a7310b_2.png": 0.280029296875,
+      "3d_bench\\c5bd8cbfea19467ab10d6ed3b1a7310b\\c5bd8cbfea19467ab10d6ed3b1a7310b_3.png": 0.2298583984375,
+      "3d_bench\\c5bd8cbfea19467ab10d6ed3b1a7310b\\c5bd8cbfea19467ab10d6ed3b1a7310b_4.png": 0.257568359375,
+      "3d_bench\\c5bd8cbfea19467ab10d6ed3b1a7310b\\c5bd8cbfea19467ab10d6ed3b1a7310b_5.png": 0.20703125,
+      "3d_bench\\c5bd8cbfea19467ab10d6ed3b1a7310b\\c5bd8cbfea19467ab10d6ed3b1a7310b_6.png": 0.21484375
+    },
+    "num_valid_images": 6
+  }
+}

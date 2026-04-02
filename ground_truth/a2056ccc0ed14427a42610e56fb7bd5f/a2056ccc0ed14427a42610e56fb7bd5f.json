@@ -1,0 +1,17 @@
+{
+  "id": "a2056ccc0ed14427a42610e56fb7bd5f",
+  "description": "a red apple",
+  "clip_similarity": {
+    "average_clip_score": 0.3128662109375,
+    "max_clip_score": 0.342529296875,
+    "individual_clip_scores": {
+      "3d_bench\\a2056ccc0ed14427a42610e56fb7bd5f\\a2056ccc0ed14427a42610e56fb7bd5f_1.png": 0.32666015625,
+      "3d_bench\\a2056ccc0ed14427a42610e56fb7bd5f\\a2056ccc0ed14427a42610e56fb7bd5f_2.png": 0.32470703125,
+      "3d_bench\\a2056ccc0ed14427a42610e56fb7bd5f\\a2056ccc0ed14427a42610e56fb7bd5f_3.png": 0.32861328125,
+      "3d_bench\\a2056ccc0ed14427a42610e56fb7bd5f\\a2056ccc0ed14427a42610e56fb7bd5f_4.png": 0.342529296875,
+      "3d_bench\\a2056ccc0ed14427a42610e56fb7bd5f\\a2056ccc0ed14427a42610e56fb7bd5f_5.png": 0.278564453125,
+      "3d_bench\\a2056ccc0ed14427a42610e56fb7bd5f\\a2056ccc0ed14427a42610e56fb7bd5f_6.png": 0.276123046875
+    },
+    "num_valid_images": 6
+  }
+}

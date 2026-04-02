@@ -1,0 +1,17 @@
+{
+  "id": "5a7303db47bc438fbfa0119cd86b69e3",
+  "description": "a large metal board with numbers and a white stripe, resembling a long metal bar or sign.",
+  "clip_similarity": {
+    "average_clip_score": 0.2672119140625,
+    "max_clip_score": 0.28515625,
+    "individual_clip_scores": {
+      "3d_bench\\5a7303db47bc438fbfa0119cd86b69e3\\5a7303db47bc438fbfa0119cd86b69e3_1.png": 0.259033203125,
+      "3d_bench\\5a7303db47bc438fbfa0119cd86b69e3\\5a7303db47bc438fbfa0119cd86b69e3_2.png": 0.278076171875,
+      "3d_bench\\5a7303db47bc438fbfa0119cd86b69e3\\5a7303db47bc438fbfa0119cd86b69e3_3.png": 0.265625,
+      "3d_bench\\5a7303db47bc438fbfa0119cd86b69e3\\5a7303db47bc438fbfa0119cd86b69e3_4.png": 0.255859375,
+      "3d_bench\\5a7303db47bc438fbfa0119cd86b69e3\\5a7303db47bc438fbfa0119cd86b69e3_5.png": 0.259521484375,
+      "3d_bench\\5a7303db47bc438fbfa0119cd86b69e3\\5a7303db47bc438fbfa0119cd86b69e3_6.png": 0.28515625
+    },
+    "num_valid_images": 6
+  }
+}

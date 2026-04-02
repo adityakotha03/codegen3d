@@ -1,0 +1,17 @@
+{
+  "id": "b1b610c7c588439d822e4af729c2f5bd",
+  "description": "A stack of wooden logs with textured bark surfaces.",
+  "clip_similarity": {
+    "average_clip_score": 0.22489420572916666,
+    "max_clip_score": 0.25634765625,
+    "individual_clip_scores": {
+      "3d_bench\\b1b610c7c588439d822e4af729c2f5bd\\b1b610c7c588439d822e4af729c2f5bd_1.png": 0.236572265625,
+      "3d_bench\\b1b610c7c588439d822e4af729c2f5bd\\b1b610c7c588439d822e4af729c2f5bd_2.png": 0.1971435546875,
+      "3d_bench\\b1b610c7c588439d822e4af729c2f5bd\\b1b610c7c588439d822e4af729c2f5bd_3.png": 0.25634765625,
+      "3d_bench\\b1b610c7c588439d822e4af729c2f5bd\\b1b610c7c588439d822e4af729c2f5bd_4.png": 0.2061767578125,
+      "3d_bench\\b1b610c7c588439d822e4af729c2f5bd\\b1b610c7c588439d822e4af729c2f5bd_5.png": 0.231201171875,
+      "3d_bench\\b1b610c7c588439d822e4af729c2f5bd\\b1b610c7c588439d822e4af729c2f5bd_6.png": 0.221923828125
+    },
+    "num_valid_images": 6
+  }
+}

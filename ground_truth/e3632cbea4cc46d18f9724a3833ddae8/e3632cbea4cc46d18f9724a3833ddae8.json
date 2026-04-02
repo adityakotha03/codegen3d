@@ -1,0 +1,17 @@
+{
+  "id": "e3632cbea4cc46d18f9724a3833ddae8",
+  "description": "a wooden bench model.",
+  "clip_similarity": {
+    "average_clip_score": 0.2880859375,
+    "max_clip_score": 0.321533203125,
+    "individual_clip_scores": {
+      "3d_bench\\e3632cbea4cc46d18f9724a3833ddae8\\e3632cbea4cc46d18f9724a3833ddae8_1.png": 0.310791015625,
+      "3d_bench\\e3632cbea4cc46d18f9724a3833ddae8\\e3632cbea4cc46d18f9724a3833ddae8_2.png": 0.305419921875,
+      "3d_bench\\e3632cbea4cc46d18f9724a3833ddae8\\e3632cbea4cc46d18f9724a3833ddae8_3.png": 0.321533203125,
+      "3d_bench\\e3632cbea4cc46d18f9724a3833ddae8\\e3632cbea4cc46d18f9724a3833ddae8_4.png": 0.3076171875,
+      "3d_bench\\e3632cbea4cc46d18f9724a3833ddae8\\e3632cbea4cc46d18f9724a3833ddae8_5.png": 0.2340087890625,
+      "3d_bench\\e3632cbea4cc46d18f9724a3833ddae8\\e3632cbea4cc46d18f9724a3833ddae8_6.png": 0.2491455078125
+    },
+    "num_valid_images": 6
+  }
+}

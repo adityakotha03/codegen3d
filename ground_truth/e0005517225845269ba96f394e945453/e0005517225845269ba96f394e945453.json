@@ -1,0 +1,17 @@
+{
+  "id": "e0005517225845269ba96f394e945453",
+  "description": "Stylized cartoon snail with a pale cream body and a warm pink shell, featuring a simplistic face with two round eyes and a cheerful expression.",
+  "clip_similarity": {
+    "average_clip_score": 0.23260498046875,
+    "max_clip_score": 0.3525390625,
+    "individual_clip_scores": {
+      "3d_bench\\e0005517225845269ba96f394e945453\\e0005517225845269ba96f394e945453_1.png": 0.1849365234375,
+      "3d_bench\\e0005517225845269ba96f394e945453\\e0005517225845269ba96f394e945453_2.png": 0.3525390625,
+      "3d_bench\\e0005517225845269ba96f394e945453\\e0005517225845269ba96f394e945453_3.png": 0.163818359375,
+      "3d_bench\\e0005517225845269ba96f394e945453\\e0005517225845269ba96f394e945453_4.png": 0.3388671875,
+      "3d_bench\\e0005517225845269ba96f394e945453\\e0005517225845269ba96f394e945453_5.png": 0.1866455078125,
+      "3d_bench\\e0005517225845269ba96f394e945453\\e0005517225845269ba96f394e945453_6.png": 0.1688232421875
+    },
+    "num_valid_images": 6
+  }
+}

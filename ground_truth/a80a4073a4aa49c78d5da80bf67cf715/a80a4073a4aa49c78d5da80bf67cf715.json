@@ -1,0 +1,17 @@
+{
+  "id": "a80a4073a4aa49c78d5da80bf67cf715",
+  "description": "cube with a textured surface resembling light-colored wood, featuring visible grain patterns and knots.",
+  "clip_similarity": {
+    "average_clip_score": 0.3236490885416667,
+    "max_clip_score": 0.34521484375,
+    "individual_clip_scores": {
+      "3d_bench\\a80a4073a4aa49c78d5da80bf67cf715\\a80a4073a4aa49c78d5da80bf67cf715_1.png": 0.33740234375,
+      "3d_bench\\a80a4073a4aa49c78d5da80bf67cf715\\a80a4073a4aa49c78d5da80bf67cf715_2.png": 0.34521484375,
+      "3d_bench\\a80a4073a4aa49c78d5da80bf67cf715\\a80a4073a4aa49c78d5da80bf67cf715_3.png": 0.339599609375,
+      "3d_bench\\a80a4073a4aa49c78d5da80bf67cf715\\a80a4073a4aa49c78d5da80bf67cf715_4.png": 0.342041015625,
+      "3d_bench\\a80a4073a4aa49c78d5da80bf67cf715\\a80a4073a4aa49c78d5da80bf67cf715_5.png": 0.2705078125,
+      "3d_bench\\a80a4073a4aa49c78d5da80bf67cf715\\a80a4073a4aa49c78d5da80bf67cf715_6.png": 0.30712890625
+    },
+    "num_valid_images": 6
+  }
+}

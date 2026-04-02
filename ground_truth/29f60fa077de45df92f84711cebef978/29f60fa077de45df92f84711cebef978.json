@@ -1,0 +1,17 @@
+{
+  "id": "29f60fa077de45df92f84711cebef978",
+  "description": "a black stove with an open door",
+  "clip_similarity": {
+    "average_clip_score": 0.2810465494791667,
+    "max_clip_score": 0.3173828125,
+    "individual_clip_scores": {
+      "3d_bench\\29f60fa077de45df92f84711cebef978\\29f60fa077de45df92f84711cebef978_1.png": 0.3173828125,
+      "3d_bench\\29f60fa077de45df92f84711cebef978\\29f60fa077de45df92f84711cebef978_2.png": 0.27490234375,
+      "3d_bench\\29f60fa077de45df92f84711cebef978\\29f60fa077de45df92f84711cebef978_3.png": 0.27587890625,
+      "3d_bench\\29f60fa077de45df92f84711cebef978\\29f60fa077de45df92f84711cebef978_4.png": 0.263916015625,
+      "3d_bench\\29f60fa077de45df92f84711cebef978\\29f60fa077de45df92f84711cebef978_5.png": 0.26953125,
+      "3d_bench\\29f60fa077de45df92f84711cebef978\\29f60fa077de45df92f84711cebef978_6.png": 0.28466796875
+    },
+    "num_valid_images": 6
+  }
+}

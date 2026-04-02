@@ -1,0 +1,17 @@
+{
+  "id": "5df981cbb7744925834d66fe5a6e8504",
+  "description": "A yellow basketball.",
+  "clip_similarity": {
+    "average_clip_score": 0.324951171875,
+    "max_clip_score": 0.336181640625,
+    "individual_clip_scores": {
+      "3d_bench\\5df981cbb7744925834d66fe5a6e8504\\5df981cbb7744925834d66fe5a6e8504_1.png": 0.336181640625,
+      "3d_bench\\5df981cbb7744925834d66fe5a6e8504\\5df981cbb7744925834d66fe5a6e8504_2.png": 0.330322265625,
+      "3d_bench\\5df981cbb7744925834d66fe5a6e8504\\5df981cbb7744925834d66fe5a6e8504_3.png": 0.335693359375,
+      "3d_bench\\5df981cbb7744925834d66fe5a6e8504\\5df981cbb7744925834d66fe5a6e8504_4.png": 0.333740234375,
+      "3d_bench\\5df981cbb7744925834d66fe5a6e8504\\5df981cbb7744925834d66fe5a6e8504_5.png": 0.303955078125,
+      "3d_bench\\5df981cbb7744925834d66fe5a6e8504\\5df981cbb7744925834d66fe5a6e8504_6.png": 0.309814453125
+    },
+    "num_valid_images": 6
+  }
+}

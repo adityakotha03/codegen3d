@@ -1,0 +1,17 @@
+{
+  "id": "d3662c2908aa4f73b5ea0917a8002679",
+  "description": "White ice cream popsicle",
+  "clip_similarity": {
+    "average_clip_score": 0.2809041341145833,
+    "max_clip_score": 0.321044921875,
+    "individual_clip_scores": {
+      "3d_bench\\d3662c2908aa4f73b5ea0917a8002679\\d3662c2908aa4f73b5ea0917a8002679_1.png": 0.31640625,
+      "3d_bench\\d3662c2908aa4f73b5ea0917a8002679\\d3662c2908aa4f73b5ea0917a8002679_2.png": 0.297607421875,
+      "3d_bench\\d3662c2908aa4f73b5ea0917a8002679\\d3662c2908aa4f73b5ea0917a8002679_3.png": 0.321044921875,
+      "3d_bench\\d3662c2908aa4f73b5ea0917a8002679\\d3662c2908aa4f73b5ea0917a8002679_4.png": 0.287841796875,
+      "3d_bench\\d3662c2908aa4f73b5ea0917a8002679\\d3662c2908aa4f73b5ea0917a8002679_5.png": 0.2247314453125,
+      "3d_bench\\d3662c2908aa4f73b5ea0917a8002679\\d3662c2908aa4f73b5ea0917a8002679_6.png": 0.23779296875
+    },
+    "num_valid_images": 6
+  }
+}

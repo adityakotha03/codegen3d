@@ -1,0 +1,17 @@
+{
+  "id": "f9a2b8a487d1416aab802cbb44c9d378",
+  "description": "Low Poly a Purple Eggplant",
+  "clip_similarity": {
+    "average_clip_score": 0.3240559895833333,
+    "max_clip_score": 0.33056640625,
+    "individual_clip_scores": {
+      "3d_bench\\f9a2b8a487d1416aab802cbb44c9d378\\f9a2b8a487d1416aab802cbb44c9d378_1.png": 0.32666015625,
+      "3d_bench\\f9a2b8a487d1416aab802cbb44c9d378\\f9a2b8a487d1416aab802cbb44c9d378_2.png": 0.316162109375,
+      "3d_bench\\f9a2b8a487d1416aab802cbb44c9d378\\f9a2b8a487d1416aab802cbb44c9d378_3.png": 0.325927734375,
+      "3d_bench\\f9a2b8a487d1416aab802cbb44c9d378\\f9a2b8a487d1416aab802cbb44c9d378_4.png": 0.32275390625,
+      "3d_bench\\f9a2b8a487d1416aab802cbb44c9d378\\f9a2b8a487d1416aab802cbb44c9d378_5.png": 0.322265625,
+      "3d_bench\\f9a2b8a487d1416aab802cbb44c9d378\\f9a2b8a487d1416aab802cbb44c9d378_6.png": 0.33056640625
+    },
+    "num_valid_images": 6
+  }
+}

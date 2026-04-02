@@ -1,0 +1,17 @@
+{
+  "id": "a8c2b341d7ed4daaa10b593c0d146e13",
+  "description": "A flat, rectangular object with a pastoral landscape painting on one side, with trees and possible water reflections, enclosed in a thin yellow-gold frame. The reverse side is solid gray.",
+  "clip_similarity": {
+    "average_clip_score": 0.22074381510416666,
+    "max_clip_score": 0.24609375,
+    "individual_clip_scores": {
+      "3d_bench\\a8c2b341d7ed4daaa10b593c0d146e13\\a8c2b341d7ed4daaa10b593c0d146e13_1.png": 0.209716796875,
+      "3d_bench\\a8c2b341d7ed4daaa10b593c0d146e13\\a8c2b341d7ed4daaa10b593c0d146e13_2.png": 0.24609375,
+      "3d_bench\\a8c2b341d7ed4daaa10b593c0d146e13\\a8c2b341d7ed4daaa10b593c0d146e13_3.png": 0.1943359375,
+      "3d_bench\\a8c2b341d7ed4daaa10b593c0d146e13\\a8c2b341d7ed4daaa10b593c0d146e13_4.png": 0.2305908203125,
+      "3d_bench\\a8c2b341d7ed4daaa10b593c0d146e13\\a8c2b341d7ed4daaa10b593c0d146e13_5.png": 0.2362060546875,
+      "3d_bench\\a8c2b341d7ed4daaa10b593c0d146e13\\a8c2b341d7ed4daaa10b593c0d146e13_6.png": 0.20751953125
+    },
+    "num_valid_images": 6
+  }
+}

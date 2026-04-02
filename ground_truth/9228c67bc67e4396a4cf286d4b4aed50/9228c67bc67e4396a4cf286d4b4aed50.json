@@ -1,0 +1,17 @@
+{
+  "id": "9228c67bc67e4396a4cf286d4b4aed50",
+  "description": "Stylized a grandfather clock with a simplified design, featuring a tapered column body in shades of gray, a black domed top with two small protrusions resembling ears, and a brown pendulum hanging from a string.",
+  "clip_similarity": {
+    "average_clip_score": 0.2797037760416667,
+    "max_clip_score": 0.31494140625,
+    "individual_clip_scores": {
+      "3d_bench\\9228c67bc67e4396a4cf286d4b4aed50\\9228c67bc67e4396a4cf286d4b4aed50_1.png": 0.30419921875,
+      "3d_bench\\9228c67bc67e4396a4cf286d4b4aed50\\9228c67bc67e4396a4cf286d4b4aed50_2.png": 0.302001953125,
+      "3d_bench\\9228c67bc67e4396a4cf286d4b4aed50\\9228c67bc67e4396a4cf286d4b4aed50_3.png": 0.31494140625,
+      "3d_bench\\9228c67bc67e4396a4cf286d4b4aed50\\9228c67bc67e4396a4cf286d4b4aed50_4.png": 0.3046875,
+      "3d_bench\\9228c67bc67e4396a4cf286d4b4aed50\\9228c67bc67e4396a4cf286d4b4aed50_5.png": 0.2252197265625,
+      "3d_bench\\9228c67bc67e4396a4cf286d4b4aed50\\9228c67bc67e4396a4cf286d4b4aed50_6.png": 0.2271728515625
+    },
+    "num_valid_images": 6
+  }
+}

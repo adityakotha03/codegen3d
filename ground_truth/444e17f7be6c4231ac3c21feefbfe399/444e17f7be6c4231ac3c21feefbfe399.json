@@ -1,0 +1,17 @@
+{
+  "id": "444e17f7be6c4231ac3c21feefbfe399",
+  "description": "low poly model of a shark",
+  "clip_similarity": {
+    "average_clip_score": 0.3150634765625,
+    "max_clip_score": 0.35400390625,
+    "individual_clip_scores": {
+      "3d_bench\\444e17f7be6c4231ac3c21feefbfe399\\444e17f7be6c4231ac3c21feefbfe399_1.png": 0.350830078125,
+      "3d_bench\\444e17f7be6c4231ac3c21feefbfe399\\444e17f7be6c4231ac3c21feefbfe399_2.png": 0.2998046875,
+      "3d_bench\\444e17f7be6c4231ac3c21feefbfe399\\444e17f7be6c4231ac3c21feefbfe399_3.png": 0.35400390625,
+      "3d_bench\\444e17f7be6c4231ac3c21feefbfe399\\444e17f7be6c4231ac3c21feefbfe399_4.png": 0.283935546875,
+      "3d_bench\\444e17f7be6c4231ac3c21feefbfe399\\444e17f7be6c4231ac3c21feefbfe399_5.png": 0.30517578125,
+      "3d_bench\\444e17f7be6c4231ac3c21feefbfe399\\444e17f7be6c4231ac3c21feefbfe399_6.png": 0.296630859375
+    },
+    "num_valid_images": 6
+  }
+}

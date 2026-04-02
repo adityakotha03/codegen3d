@@ -1,0 +1,17 @@
+{
+  "id": "4902255e21d143bcaefda91270e3dacb",
+  "description": "a small wooden hut with a thatched roof.",
+  "clip_similarity": {
+    "average_clip_score": 0.3184814453125,
+    "max_clip_score": 0.362060546875,
+    "individual_clip_scores": {
+      "3d_bench\\4902255e21d143bcaefda91270e3dacb\\4902255e21d143bcaefda91270e3dacb_1.png": 0.346923828125,
+      "3d_bench\\4902255e21d143bcaefda91270e3dacb\\4902255e21d143bcaefda91270e3dacb_2.png": 0.35107421875,
+      "3d_bench\\4902255e21d143bcaefda91270e3dacb\\4902255e21d143bcaefda91270e3dacb_3.png": 0.362060546875,
+      "3d_bench\\4902255e21d143bcaefda91270e3dacb\\4902255e21d143bcaefda91270e3dacb_4.png": 0.31884765625,
+      "3d_bench\\4902255e21d143bcaefda91270e3dacb\\4902255e21d143bcaefda91270e3dacb_5.png": 0.287109375,
+      "3d_bench\\4902255e21d143bcaefda91270e3dacb\\4902255e21d143bcaefda91270e3dacb_6.png": 0.244873046875
+    },
+    "num_valid_images": 6
+  }
+}

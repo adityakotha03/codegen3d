@@ -1,0 +1,17 @@
+{
+  "id": "63287bddbce64d04894ef40fac69ae09",
+  "description": "a rusty metal barrel with moss and a yellow biohazard warning sign on it.",
+  "clip_similarity": {
+    "average_clip_score": 0.2644246419270833,
+    "max_clip_score": 0.339111328125,
+    "individual_clip_scores": {
+      "3d_bench\\63287bddbce64d04894ef40fac69ae09\\63287bddbce64d04894ef40fac69ae09_1.png": 0.339111328125,
+      "3d_bench\\63287bddbce64d04894ef40fac69ae09\\63287bddbce64d04894ef40fac69ae09_2.png": 0.28662109375,
+      "3d_bench\\63287bddbce64d04894ef40fac69ae09\\63287bddbce64d04894ef40fac69ae09_3.png": 0.282958984375,
+      "3d_bench\\63287bddbce64d04894ef40fac69ae09\\63287bddbce64d04894ef40fac69ae09_4.png": 0.27392578125,
+      "3d_bench\\63287bddbce64d04894ef40fac69ae09\\63287bddbce64d04894ef40fac69ae09_5.png": 0.2042236328125,
+      "3d_bench\\63287bddbce64d04894ef40fac69ae09\\63287bddbce64d04894ef40fac69ae09_6.png": 0.19970703125
+    },
+    "num_valid_images": 6
+  }
+}

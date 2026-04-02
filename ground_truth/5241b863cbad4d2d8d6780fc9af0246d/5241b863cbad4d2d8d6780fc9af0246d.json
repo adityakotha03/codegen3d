@@ -1,0 +1,17 @@
+{
+  "id": "5241b863cbad4d2d8d6780fc9af0246d",
+  "description": "Low Poly Ice Cream Cone",
+  "clip_similarity": {
+    "average_clip_score": 0.31329345703125,
+    "max_clip_score": 0.3642578125,
+    "individual_clip_scores": {
+      "3d_bench\\5241b863cbad4d2d8d6780fc9af0246d\\5241b863cbad4d2d8d6780fc9af0246d_1.png": 0.357177734375,
+      "3d_bench\\5241b863cbad4d2d8d6780fc9af0246d\\5241b863cbad4d2d8d6780fc9af0246d_2.png": 0.354736328125,
+      "3d_bench\\5241b863cbad4d2d8d6780fc9af0246d\\5241b863cbad4d2d8d6780fc9af0246d_3.png": 0.3642578125,
+      "3d_bench\\5241b863cbad4d2d8d6780fc9af0246d\\5241b863cbad4d2d8d6780fc9af0246d_4.png": 0.344482421875,
+      "3d_bench\\5241b863cbad4d2d8d6780fc9af0246d\\5241b863cbad4d2d8d6780fc9af0246d_5.png": 0.2451171875,
+      "3d_bench\\5241b863cbad4d2d8d6780fc9af0246d\\5241b863cbad4d2d8d6780fc9af0246d_6.png": 0.2139892578125
+    },
+    "num_valid_images": 6
+  }
+}
